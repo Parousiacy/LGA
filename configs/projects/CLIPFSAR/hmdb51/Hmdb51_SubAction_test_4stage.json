@@ -1,0 +1,102 @@
+[
+    {
+        "Action Label": "fencing",
+        "Scene Description": "two humans, fencing masks, swords (foils or epees), fencing gear, indoor gym",
+        "Sub-Action Description": [
+            "A person stands in an en garde position, holding their sword and preparing to engage.",
+            "A person lunges forward, extending their sword toward their opponent.",
+            "A person parries an incoming attack by deflecting the opponent’s blade.",
+            "A person retreats or resets their stance, preparing for the next exchange."
+          ]
+    },
+    {
+        "Action Label": "kick",
+        "Scene Description": "two humans, outdoor or indoor setting, one person preparing to kick another, casual or sports attire, with a neutral background, possibly a training or combat scenario",
+        "Sub-Action Description": [
+            "A person shifts their weight onto one leg while preparing to lift the other.",
+            "A person raises their leg and bends the knee, positioning for the kick.",
+            "A person extends their leg forward, making contact with a target or air.",
+            "A person retracts their leg and returns to a balanced stance."
+          ]
+    },
+    {
+        "Action Label": "kick ball",
+        "Scene Description": "human, outdoor setting, grassy field, ball, casual sports attire",
+        "Sub-Action Description": [
+            "A person approaches the ball, positioning their body for the kick.",
+            "A person plants one foot next to the ball while preparing to swing the other leg.",
+            "A person swings their kicking leg forward, making contact with the ball.",
+            "A person follows through with their leg motion while watching the ball travel."
+          ]
+    },
+    {
+        "Action Label": "pick",
+        "Scene Description": "human, outdoor or indoor setting, object (like fruit or an item), casual attire",
+        "Sub-Action Description": [
+            "A person extends their hand toward an object.",
+            "A person positions their fingers around the object to grasp it.",
+            "A person lifts the object off the surface while maintaining grip.",
+            "A person moves the object away from its original position."
+          ]
+    },
+    {
+        "Action Label": "pour",
+        "Scene Description": "human, kitchen or outdoor setting, liquid container (like a pitcher or bottle), glass or cup",
+        "Sub-Action Description": [
+            "A person picks up a container filled with liquid.",
+            "A person tilts the container over another vessel, aligning the opening.",
+            "A person pours the liquid as it flows into the receiving container.",
+            "A person returns the container to an upright position after pouring."
+          ]
+    },
+    {
+        "Action Label": "pushup",
+        "Scene Description": "human, indoor or outdoor setting, exercise mat or floor, casual workout attire",
+        "Sub-Action Description": [
+            "A person positions themselves face down with hands and feet on the ground, arms extended.",
+            "A person bends their elbows, lowering their body toward the ground while maintaining a straight posture.",
+            "A person pushes against the ground, extending their arms to lift their body back up.",
+            "A person returns to the starting position and prepares for the next repetition."
+          ]
+    },
+    {
+        "Action Label": "run",
+        "Scene Description": "human, outdoor setting, running path or track, athletic attire, possibly with other people in the background",
+        "Sub-Action Description": [
+            "A person leans forward and pushes off the ground with one foot.",
+            "A person lifts one knee while swinging their arms for momentum.",
+            "A person lands on the front foot while the back foot prepares to push off again.",
+            "A person repeats the rapid stepping motion to maintain continuous movement."
+          ]
+    },
+    {
+        "Action Label": "sit",
+        "Scene Description": "human, indoor or outdoor setting, chair or bench, casual attire",
+        "Sub-Action Description": [
+            "A person approaches a seat or prepares to lower themselves to the ground.",
+            "A person bends their knees and shifts their weight backward.",
+            "A person continues lowering their body while maintaining balance.",
+            "A person reaches the seated position, resting on the surface."
+          ]
+    },
+    {
+        "Action Label": "smoke",
+        "Scene Description": "human, outdoor or indoor setting, cigarette or cigar, casual attire, possibly with an ashtray or smoke in the air",
+        "Sub-Action Description": [
+            "A person picks up a cigarette, cigar, or vaping device and brings it to their lips.",
+            "A person lights the cigarette or activates the device.",
+            "A person inhales smoke or vapor while holding the object near their mouth.",
+            "A person exhales the smoke or vapor into the air."
+          ]
+    },
+    {
+        "Action Label": "talk",
+        "Scene Description": "two humans, indoor or outdoor setting, casual attire, possibly sitting or standing near each other",
+        "Sub-Action Description": [
+            "A person faces another individual or a device, preparing to speak.",
+            "A person opens their mouth and begins forming words.",
+            "A person continues speaking while using facial expressions or gestures.",
+            "A person pauses or stops speaking, awaiting a response or concluding the conversation."
+          ]
+    }
+]

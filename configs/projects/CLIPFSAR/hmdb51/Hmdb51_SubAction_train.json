@@ -1,0 +1,281 @@
+[
+    {
+        "Action Label": "brush hair",
+        "Scene Description": "human, hairbrush, mirror, bathroom or bedroom",
+        "Sub-Action Description": [
+            "A photo of a person holding a hairbrush, standing in front of a mirror, preparing to brush their hair.",
+            "A photo of the person using the hairbrush to smooth and detangle their hair, starting from the ends.",
+            "A photo of the person finishing brushing their hair, possibly admiring the result in the mirror."
+        ]
+    },
+    {
+        "Action Label": "catch",
+        "Scene Description": "human, outdoor setting, ball or flying object (like a basketball baseball football or frisbee), casual attire, possibly with a field or court in the background",
+        "Sub-Action Description": [
+            "A photo of a person watching the incoming object, preparing to catch it.",
+            "A photo of the person reaching out with their hands to intercept the object.",
+            "A photo of the person successfully catching the object, with hands closed around it."
+        ]
+    },
+    {
+        "Action Label": "chew",
+        "Scene Description": "human, food, dining table, plate",
+        "Sub-Action Description": [
+            "A photo of a person sitting at a dining table, bringing a piece of food towards their mouth to take a bite.",
+            "A photo of the person with their mouth closed, visibly chewing the food as they enjoy it.",
+            "A photo of the person finishing chewing, possibly swallowing and preparing to take another bite."
+        ]
+    },
+    {
+        "Action Label": "clap",
+        "Scene Description": "human, audience, open space, event",
+        "Sub-Action Description": [
+            "A photo of a person in an audience, hands raised and poised to clap as they watch a performance.",
+            "A photo of the person clapping their hands together, producing a sound of appreciation.",
+            "A photo of the person smiling, hands coming down after the applause, possibly looking at the performer."
+        ]
+    },
+    {
+        "Action Label": "climb",
+        "Scene Description": "human, outdoor setting, mountain or climbing wall, climbing gear (like harness and ropes), natural scenery or urban environment",
+        "Sub-Action Description": [
+            "A photo of a person at the base of the mountain or wall, preparing to start climbing.",
+            "A photo of the person climbing, hands gripping the rock or holds, with feet positioned for balance.",
+            "A photo of the person nearing the top, with a focus on their upward movement."
+        ]
+    },
+    {
+        "Action Label": "climb stairs",
+        "Scene Description": "human, staircase, indoor setting, railing",
+        "Sub-Action Description": [
+            "A photo of a person at the bottom of a staircase, preparing to start climbing, hand on the railing.",
+            "A photo of the person mid-climb, lifting one foot onto a stair, maintaining balance with the other foot on the previous step.",
+            "A photo of the person reaching the top of the staircase, stepping onto the landing and looking back down."
+        ]
+    },
+    {
+        "Action Label": "diving",
+        "Scene Description": "human, water, swimming pool, goggles",
+        "Sub-Action Description": [
+            "A photo of a person at the edge of a swimming pool, preparing to dive, wearing goggles.",
+            "A photo of the person diving into the water, body streamlined and arms extended forward.",
+            "A photo of the person underwater, legs kicking and arms moving, preparing to swim back to the surface."
+        ]
+    },
+    {
+        "Action Label": "draw sword",
+        "Scene Description": "human, sword, outdoor setting, armor",
+        "Sub-Action Description": [
+            "A photo of a person in armor standing with one hand on the hilt of a sheathed sword, preparing to draw.",
+            "A photo of the person pulling the sword from its sheath, blade glinting in the light as they lift it.",
+            "A photo of the person fully drawing the sword, holding it confidently in front of them, ready for action."
+        ]
+    },
+    {
+        "Action Label": "dribble",
+        "Scene Description": "human, basketball, court, hoop",
+        "Sub-Action Description": [
+            "A photo of a person standing on a basketball court, holding a basketball at waist height, preparing to dribble.",
+            "A photo of the person bouncing the basketball on the court, eyes focused ahead as they move.",
+            "A photo of the person dribbling towards the hoop, legs in a dynamic stance as they advance."
+        ]
+    },
+    {
+        "Action Label": "drink",
+        "Scene Description": "human, beverage, cup, indoor setting",
+        "Sub-Action Description": [
+            "A photo of a person holding a cup, tilting it slightly towards their mouth as they prepare to drink.",
+            "A photo of the person sipping from the cup, eyes focused on the beverage.",
+            "A photo of the person lowering the cup after taking a drink, possibly smiling or looking refreshed."
+        ]
+    },
+    {
+        "Action Label": "fall floor",
+        "Scene Description": "human, indoor space, floor, possible obstacles",
+        "Sub-Action Description": [
+            "A photo of a person losing balance and beginning to fall towards the floor, arms flailing slightly.",
+            "A photo of the person in mid-air, descending towards the floor with a surprised expression.",
+            "A photo of the person on the floor, possibly sitting up or lying down, looking around after the fall."
+        ]
+    },
+    {
+        "Action Label": "flicflac",
+        "Scene Description": "human, gymnasium, mat, athletic wear",
+        "Sub-Action Description": [
+            "A photo of a person in an athletic stance, preparing to perform a flicflac on a mat.",
+            "A photo of the person executing the flicflac, legs extended and body inverted as they rotate mid-air.",
+            "A photo of the person landing on the mat, completing the flicflac and regaining balance."
+        ]
+    },
+    {
+        "Action Label": "handstand",
+        "Scene Description": "human, gymnasium, mat, athletic wear",
+        "Sub-Action Description": [
+            "A photo of a person in a standing position, preparing to kick up into a handstand, hands on the mat.",
+            "A photo of the person in an inverted position, balancing on their hands with legs extended upward.",
+            "A photo of the person coming down from the handstand, legs starting to lower towards the mat."
+        ]
+    },
+    {
+        "Action Label": "hug",
+        "Scene Description": "two humans, outdoor setting, park, trees",
+        "Sub-Action Description": [
+            "A photo of two people approaching each other with open arms, preparing to embrace.",
+            "A photo of the two people in the middle of a hug, arms wrapped around each other tightly.",
+            "A photo of the two people stepping back from the hug, smiling at each other afterward."
+        ]
+    },
+    {
+        "Action Label": "jump",
+        "Scene Description": "human, outdoor setting, grass, sunlight",
+        "Sub-Action Description": [
+            "A photo of a person bending their knees, preparing to jump off the ground.",
+            "A photo of the person in mid-air, arms raised and legs extended, as they jump.",
+            "A photo of the person landing back on the ground, knees slightly bent to absorb the impact."
+        ]
+    },
+    {
+        "Action Label": "kiss",
+        "Scene Description": "two humans, outdoor setting, park, trees",
+        "Sub-Action Description": [
+            "A photo of two people leaning towards each other, smiling as they prepare to kiss.",
+            "A photo of the two people with their lips almost touching, eyes closed in anticipation.",
+            "A photo of the two people pulling back slightly after the kiss, looking at each other fondly."
+        ]
+    },
+    {
+        "Action Label": "pullup",
+        "Scene Description": "human, gym, pull-up bar, athletic wear",
+        "Sub-Action Description": [
+            "A photo of a person hanging from a pull-up bar with arms extended, preparing to begin the pull-up.",
+            "A photo of the person pulling themselves up, chin approaching the bar with muscles engaged.",
+            "A photo of the person at the top of the pull-up, chin above the bar, pausing before lowering back down."
+        ]
+    },
+    {
+        "Action Label": "punch",
+        "Scene Description": "human, boxing ring, gloves, opponent",
+        "Sub-Action Description": [
+            "A photo of a person in a boxing stance, preparing to throw a punch with their fist clenched.",
+            "A photo of the person extending their arm forward, making contact with an opponent or target.",
+            "A photo of the person retracting their arm after the punch, returning to a defensive stance."
+        ]
+    },
+    {
+        "Action Label": "push",
+        "Scene Description": "human, object, outdoor setting, grass or pavement",
+        "Sub-Action Description": [
+            "A photo of a person leaning forward, hands against an object, preparing to push.",
+            "A photo of the person exerting force, arms extended as they push the object away.",
+            "A photo of the object moving away from the person, who is following through with the push."
+        ]
+    },
+    {
+        "Action Label": "ride bike",
+        "Scene Description": "human, bicycle, outdoor setting, road or path",
+        "Sub-Action Description": [
+            "A photo of a person sitting on a bicycle, hands on the handlebars, preparing to start riding.",
+            "A photo of the person pedaling forward, legs in motion and a focused expression.",
+            "A photo of the person riding the bike, arms steady, as they navigate a turn or go straight."
+        ]
+    },
+    {
+        "Action Label": "ride horse",
+        "Scene Description": "human, horse, outdoor setting, field or arena",
+        "Sub-Action Description": [
+            "A photo of a person sitting on a horse, holding the reins and preparing to start riding.",
+            "A photo of the person urging the horse forward, legs positioned for balance and control.",
+            "A photo of the person riding the horse, both moving together at a steady pace across the field."
+        ]
+    },
+    {
+        "Action Label": "shake hands",
+        "Scene Description": "two humans, indoor setting, office or meeting room",
+        "Sub-Action Description": [
+            "A photo of two people standing facing each other, preparing to shake hands.",
+            "A photo of the two people with their hands clasped in a handshake, smiling at each other.",
+            "A photo of the two people releasing their hands after the handshake, possibly stepping back."
+        ]
+    },
+    {
+        "Action Label": "shoot bow",
+        "Scene Description": "human, archery range, bow and arrow, target",
+        "Sub-Action Description": [
+            "A photo of a person standing with a bow drawn back, focused on the target ahead.",
+            "A photo of the person releasing the arrow, the bowstring snapping forward.",
+            "A photo of the arrow in flight towards the target, with the person watching the trajectory."
+        ]
+    },
+    {
+        "Action Label": "situp",
+        "Scene Description": "human, gym, exercise mat, fitness attire",
+        "Sub-Action Description": [
+            "A photo of a person lying on their back on a mat, knees bent and feet flat on the ground, preparing to perform a sit-up.",
+            "A photo of the person lifting their torso off the mat, engaging their core muscles.",
+            "A photo of the person sitting up fully, with their back straight and arms crossed over their chest or behind their head."
+        ]
+    },
+    {
+        "Action Label": "stand",
+        "Scene Description": "human, indoor or outdoor setting, floor or ground, casual attire",
+        "Sub-Action Description": [
+            "A photo of a person in a relaxed position, preparing to stand up from a seated position.",
+            "A photo of the person rising to a standing position, legs extending and arms possibly assisting.",
+            "A photo of the person fully standing upright, feet shoulder-width apart and posture balanced."
+        ]
+    },
+    {
+        "Action Label": "sword",
+        "Scene Description": "two humans, outdoor or indoor setting, swords in hand, focused expressions, possibly wearing protective gear or costumes, with a neutral background",
+        "Sub-Action Description": [
+            "A photo of two individuals facing each other, readying their swords for combat.",
+            "A photo of one fighter lunging forward, striking with their sword while the other defends.",
+            "A photo of the second fighter counterattacking, with both swords engaged in the clash."
+        ]
+    },
+    {
+        "Action Label": "sword exercise",
+        "Scene Description": "one human, indoor or outdoor setting, practicing with a sword, wearing workout attire, possibly in a dojo or open space with clear surroundings",
+        "Sub-Action Description": [
+            "A photo of a person in a starting stance, holding the sword with both hands, preparing to begin the exercise.",
+            "A photo of the person performing a specific movement, such as a slash or thrust, with the sword extended.",
+            "A photo of the person finishing the movement, returning to a ready position with the sword held at their side."
+        ]
+    },
+    {
+        "Action Label": "throw",
+        "Scene Description": "human, outdoor setting, object (like a ball), grass or field",
+        "Sub-Action Description": [
+            "A photo of a person standing with an object in hand, preparing to throw it.",
+            "A photo of the person in mid-motion, arm extended back as they initiate the throw.",
+            "A photo of the object flying through the air after being released from the person's hand."
+        ]
+    },
+    {
+        "Action Label": "turn",
+        "Scene Description": "one human, indoor or outdoor setting, casual attire, possibly with a neutral background, focusing on the head movement",
+        "Sub-Action Description": [
+            "A photo of a person facing forward, preparing to turn their head to the side.",
+            "A photo of the person actively turning their head, with the neck engaged and eyes focused in the new direction.",
+            "A photo of the person with their head fully turned, looking at something or someone off to the side."
+        ]
+    },
+    {
+        "Action Label": "walk",
+        "Scene Description": "human, outdoor setting, path or sidewalk, casual attire",
+        "Sub-Action Description": [
+            "A photo of a person standing upright, preparing to take a step forward.",
+            "A photo of the person in mid-stride, one foot lifted and moving ahead.",
+            "A photo of the person walking confidently, arms relaxed by their sides."
+        ]
+    },
+    {
+        "Action Label": "wave",
+        "Scene Description": "human, outdoor or indoor setting, casual attire, possibly other people in the background",
+        "Sub-Action Description": [
+            "A photo of a person raising one hand, preparing to wave.",
+            "A photo of the person moving their hand back and forth in a waving motion.",
+            "A photo of the person lowering their hand after completing the wave, possibly smiling."
+        ]
+    }
+]

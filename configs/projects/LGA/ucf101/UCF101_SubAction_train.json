@@ -1,0 +1,632 @@
+[
+    {
+        "Action Label": "Apply Eye Makeup",
+        "Scene Description": "human, eye makeup products (such as eyeshadow, eyeliner, mascara), mirror, indoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A person holds an eye makeup product, looking into a mirror as they prepare to apply it.",
+            "Stage 2: The person applies the makeup to their eyelid or lashes, focusing on even and precise strokes.",
+            "Stage 3: The person completes the application, inspecting their eye makeup in the mirror."
+        ]
+    },
+    {
+        "Action Label": "Archery",
+        "Scene Description": "human, bow, arrow, target, outdoor setting, archery range",
+        "Sub-Action Description": [
+            "Stage 1: A person holds a bow and loads an arrow, aiming towards a target in the distance.",
+            "Stage 2: The person pulls back the bowstring, focusing intently on the target.",
+            "Stage 3: The person releases the arrow, watching as it flies towards the target."
+        ]
+    },
+    {
+        "Action Label": "Baby Crawling",
+        "Scene Description": "baby, indoor floor or soft surface, toys or family nearby",
+        "Sub-Action Description": [
+            "Stage 1: A baby is positioned on all fours, preparing to start crawling on the floor.",
+            "Stage 2: The baby begins to move forward, coordinating hands and knees to propel themselves.",
+            "Stage 3: The baby continues crawling, looking ahead, possibly reaching toward a toy or person."
+        ]
+    },
+    {
+        "Action Label": "Balance Beam",
+        "Scene Description": "human, balance beam, indoor gym or gymnastics area, athletic attire",
+        "Sub-Action Description": [
+            "Stage 1: A person steps onto a balance beam, positioning themselves carefully at the starting point.",
+            "Stage 2: The person begins moving forward along the beam, arms outstretched for balance.",
+            "Stage 3: The person reaches the end of the beam, executing a pose or dismount to complete the routine."
+        ]
+    },
+    {
+        "Action Label": "Band Marching",
+        "Scene Description": "marching band members, instruments (such as drums trumpets), uniforms, outdoor parade or field",
+        "Sub-Action Description": [
+            "Stage 1: Band members are lined up in formation, holding their instruments, ready to start marching.",
+            "Stage 2: The band begins marching in sync, playing their instruments as they move forward.",
+            "Stage 3: The band continues marching down the route, maintaining formation and rhythm as they perform."
+        ]
+    },
+    {
+        "Action Label": "Baseball Pitch",
+        "Scene Description": "baseball player, baseball, pitcher's mound, baseball field",
+        "Sub-Action Description": [
+            "Stage 1: The pitcher stands on the mound, holding the baseball in one hand, preparing to throw.",
+            "Stage 2: The pitcher winds up, bringing their arm back and lifting one leg to generate momentum.",
+            "Stage 3: The pitcher releases the baseball, following through with their arm as the ball travels toward the batter."
+        ]
+    },
+    {
+        "Action Label": "Basketball",
+        "Scene Description": "basketball player, basketball, court, hoop",
+        "Sub-Action Description": [
+            "Stage 1: A player stands on the court, holding the basketball and preparing to make a move.",
+            "Stage 2: The player dribbles the basketball, moving toward the hoop and positioning for a shot.",
+            "Stage 3: The player jumps and releases the basketball, aiming for the hoop to make a basket."
+        ]
+    },
+    {
+        "Action Label": "Basketball Dunk",
+        "Scene Description": "basketball player, basketball, court, hoop",
+        "Sub-Action Description": [
+            "Stage 1: A player approaches the hoop while dribbling the basketball, gathering momentum for a dunk.",
+            "Stage 2: The player jumps powerfully toward the hoop, holding the basketball with both hands.",
+            "Stage 3: The player slams the basketball through the hoop, completing the dunk and hanging briefly on the rim."
+        ]
+    },
+    {
+        "Action Label": "Bench Press",
+        "Scene Description": "human, barbell with weights, bench, gym",
+        "Sub-Action Description": [
+            "Stage 1: A person lies back on the bench, gripping the barbell above them with both hands.",
+            "Stage 2: The person lifts the barbell off the rack and lowers it slowly towards their chest.",
+            "Stage 3: The person pushes the barbell upwards, fully extending their arms to complete the press."
+        ]
+    },
+    {
+        "Action Label": "Biking",
+        "Scene Description": "human, bicycle, outdoor path or road, casual or athletic attire",
+        "Sub-Action Description": [
+            "Stage 1: A person sits on the bicycle, hands on the handlebars and feet on the pedals, preparing to ride.",
+            "Stage 2: The person begins pedaling, moving forward along the path or road.",
+            "Stage 3: The person continues biking, maintaining speed and balance as they navigate the route."
+        ]
+    },
+    {
+        "Action Label": "Billiards",
+        "Scene Description": "human, pool table, cue stick, billiard balls, indoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A person positions themselves next to the pool table, aiming the cue stick at the cue ball.",
+            "Stage 2: The person lines up their shot, focusing on the position of the balls.",
+            "Stage 3: The person strikes the cue ball with the cue stick, sending it toward the targeted billiard balls."
+        ]
+    },
+    {
+        "Action Label": "Blow Dry Hair",
+        "Scene Description": "human, hair dryer, mirror, indoor setting, hair wet or damp",
+        "Sub-Action Description": [
+            "Stage 1: A person holds a hair dryer in one hand, preparing to dry their wet hair in front of a mirror.",
+            "Stage 2: The person turns on the hair dryer, directing the airflow at their hair and starting to move it around.",
+            "Stage 3: The person continues to blow dry their hair, ensuring it's dry and styled as they check their reflection."
+        ]
+    },
+    {
+        "Action Label": "Body Weight Squats",
+        "Scene Description": "human, indoor or outdoor setting, exercise mat or flat surface, athletic attire",
+        "Sub-Action Description": [
+            "Stage 1: A person stands upright with feet shoulder-width apart, preparing to perform a squat.",
+            "Stage 2: The person lowers into a squat position, bending their knees and pushing their hips back while keeping their chest up.",
+            "Stage 3: The person rises back up to a standing position, completing the squat and preparing for the next repetition."
+        ]
+    },
+    {
+        "Action Label": "Bowling",
+        "Scene Description": "human, bowling alley, bowling ball, pins, lane",
+        "Sub-Action Description": [
+            "Stage 1: A person stands at the start of the lane, holding a bowling ball and preparing to bowl.",
+            "Stage 2: The person steps forward, swinging the ball back before releasing it down the lane.",
+            "Stage 3: The ball rolls down the lane towards the pins, with the person watching as it approaches the target."
+        ]
+    },
+    {
+        "Action Label": "Boxing Punching Bag",
+        "Scene Description": "human, punching bag, gym, boxing gloves",
+        "Sub-Action Description": [
+            "Stage 1: A person stands in a boxing stance in front of a punching bag, hands up and ready to strike.",
+            "Stage 2: The person throws a punch, making contact with the punching bag using a gloved fist.",
+            "Stage 3: The person follows through with the punch, causing the bag to swing slightly from the impact."
+        ]
+    },
+    {
+        "Action Label": "Boxing Speed Bag",
+        "Scene Description": "human, speed bag, gym, boxing gloves",
+        "Sub-Action Description": [
+            "Stage 1: A person stands in front of a speed bag, hands raised and ready, eyes focused on the bag.",
+            "Stage 2: The person begins punching the speed bag rhythmically with quick, controlled jabs, keeping a steady rhythm.",
+            "Stage 3: The person maintains the motion, hitting the bag with alternating hands as it rebounds back and forth."
+        ]
+    },
+    {
+        "Action Label": "Breast Stroke",
+        "Scene Description": "human, swimming pool, water, swimsuit",
+        "Sub-Action Description": [
+            "Stage 1: A swimmer positions themselves in the water, arms extended forward and legs together.",
+            "Stage 2: The swimmer pulls their arms out and back in a circular motion while lifting their head to breathe.",
+            "Stage 3: The swimmer kicks their legs in a frog-like motion, gliding forward before repeating the stroke."
+        ]
+    },
+    {
+        "Action Label": "Brushing Teeth",
+        "Scene Description": "human, toothbrush, toothpaste, sink, bathroom mirror",
+        "Sub-Action Description": [
+            "Stage 1: A person stands at the sink, applying toothpaste onto a toothbrush, preparing to brush.",
+            "Stage 2: The person begins brushing their teeth, moving the toothbrush back and forth over their teeth.",
+            "Stage 3: The person rinses their mouth and toothbrush, completing the brushing routine."
+        ]
+    },
+    {
+        "Action Label": "Cricket Bowling",
+        "Scene Description": "human, cricket ball, pitch, wicket, cricket field",
+        "Sub-Action Description": [
+            "Stage 1: A bowler stands at the beginning of their run-up, holding the cricket ball in one hand.",
+            "Stage 2: The bowler runs forward, preparing to bowl, with their arm swinging back and the ball ready to be released.",
+            "Stage 3: The bowler releases the ball towards the batsman, following through with their arm as the ball travels down the pitch toward the wicket."
+        ]
+    },
+    {
+        "Action Label": "Drumming",
+        "Scene Description": "human, drum set, drumsticks, indoor or stage setting",
+        "Sub-Action Description": [
+            "Stage 1: A person sits at a drum set, holding drumsticks in both hands, ready to play.",
+            "Stage 2: The person begins striking the drums and cymbals rhythmically, moving their arms in sync.",
+            "Stage 3: The person continues drumming, creating a steady beat and occasionally adding fills."
+        ]
+    },
+    {
+        "Action Label": "Fencing",
+        "Scene Description": "two humans, fencing swords, fencing masks, indoor setting, fencing piste",
+        "Sub-Action Description": [
+            "Stage 1: Two fencers face each other on the piste, standing in en garde position with swords raised.",
+            "Stage 2: One fencer lunges forward, aiming their sword at the opponent, while the other prepares to parry.",
+            "Stage 3: The fencers engage in a quick exchange of moves, with swords clashing as they attempt to score points."
+        ]
+    },
+    {
+        "Action Label": "Field Hockey Penalty",
+        "Scene Description": "human player, hockey stick, ball, goal, goalie, outdoor field",
+        "Sub-Action Description": [
+            "Stage 1: The player positions the ball on the penalty spot, preparing to take the shot, while the goalie stands ready near the goal.",
+            "Stage 2: The player swings their hockey stick back, focusing on striking the ball toward the goal.",
+            "Stage 3: The player hits the ball, sending it towards the goal as the goalie reacts, attempting to block the shot."
+        ]
+    },
+    {
+        "Action Label": "Frisbee Catch",
+        "Scene Description": "human, frisbee, outdoor field, open sky",
+        "Sub-Action Description": [
+            "Stage 1: A person stands ready on an open field, watching a frisbee flying toward them.",
+            "Stage 2: The person reaches out with their hands, positioning them to intercept the frisbee mid-air.",
+            "Stage 3: The person successfully catches the frisbee, securing it with both hands and preparing for the next move."
+        ]
+    },
+    {
+        "Action Label": "Front Crawl",
+        "Scene Description": "human swimmer, swimming pool, water, swimsuit",
+        "Sub-Action Description": [
+            "Stage 1: The swimmer lies face-down in the water, arms extended forward and legs kicking steadily.",
+            "Stage 2: The swimmer alternates arm strokes, bringing one arm forward while the other pushes back through the water.",
+            "Stage 3: The swimmer turns their head to the side to take a breath, maintaining momentum as they glide forward."
+        ]
+    },
+    {
+        "Action Label": "Haircut",
+        "Scene Description": "human, hair stylist, scissors or clippers, salon chair, mirror",
+        "Sub-Action Description": [
+            "Stage 1: A person sits in a salon chair, with a stylist preparing tools and positioning themselves behind the person.",
+            "Stage 2: The stylist begins cutting the person's hair, using scissors or clippers to trim specific sections.",
+            "Stage 3: The stylist finishes the cut, inspecting the final result in the mirror as the person views their new hairstyle."
+        ]
+    },
+    {
+        "Action Label": "Hammering",
+        "Scene Description": "human, hammer, nail, wooden or metal surface, indoor or outdoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A person holds a nail in place on a surface, preparing to hammer it in.",
+            "Stage 2: The person raises the hammer and brings it down to strike the nail, beginning to drive it into the surface.",
+            "Stage 3: The person continues hammering until the nail is fully embedded in the surface."
+        ]
+    },
+    {
+        "Action Label": "Head Massage",
+        "Scene Description": "human receiving massage, masseuse, indoor setting, massage chair or table",
+        "Sub-Action Description": [
+            "Stage 1: The person receiving the massage sits or lies down comfortably, while the masseuse places their hands on their head.",
+            "Stage 2: The masseuse begins massaging the scalp with gentle, circular motions, focusing on relaxation.",
+            "Stage 3: The masseuse continues massaging different areas of the head, applying pressure as needed to relieve tension."
+        ]
+    },
+    {
+        "Action Label": "Hula Hoop",
+        "Scene Description": "human, hula hoop, open space, casual or workout attire",
+        "Sub-Action Description": [
+            "Stage 1: A person stands in an open space, holding a hula hoop around their waist, preparing to spin it.",
+            "Stage 2: The person begins moving their hips in a circular motion, causing the hula hoop to spin around their waist.",
+            "Stage 3: The person maintains the motion, keeping the hula hoop spinning as it rotates around their body."
+        ]
+    },
+    {
+        "Action Label": "Javelin Throw",
+        "Scene Description": "athlete, javelin, track and field area, grassy or sand surface",
+        "Sub-Action Description": [
+            "Stage 1: The athlete holds the javelin in one hand, standing at the start of the throwing area and preparing to launch.",
+            "Stage 2: The athlete begins their run-up, accelerating towards the throwing line while maintaining control of the javelin.",
+            "Stage 3: The athlete reaches the throwing line, plants their feet, and releases the javelin in a powerful throw, following through with their arm as the javelin flies towards the target area."
+        ]
+    },
+    {
+        "Action Label": "Juggling Balls",
+        "Scene Description": "human, multiple balls, open space, casual or performance attire",
+        "Sub-Action Description": [
+            "Stage 1: A person stands in an open space, holding multiple balls and preparing to start juggling.",
+            "Stage 2: The person tosses the balls into the air in a controlled sequence, keeping each ball in motion.",
+            "Stage 3: The person continues juggling, catching and throwing each ball smoothly in a repeating cycle."
+        ]
+    },
+    {
+        "Action Label": "Jumping Jack",
+        "Scene Description": "human, open space, athletic or workout attire",
+        "Sub-Action Description": [
+            "Stage 1: A person stands upright with feet together and arms at their sides, preparing to begin the exercise.",
+            "Stage 2: The person jumps, spreading their legs apart and raising their arms above their head.",
+            "Stage 3: The person lands back in the starting position with feet together and arms at their sides, completing one repetition."
+        ]
+    },
+    {
+        "Action Label": "Kayaking",
+        "Scene Description": "human, kayak, paddle, water (lake river or ocean), life jacket",
+        "Sub-Action Description": [
+            "Stage 1: A person sits in a kayak on the water, holding a paddle with both hands, preparing to start paddling.",
+            "Stage 2: The person dips one end of the paddle into the water and pulls, propelling the kayak forward.",
+            "Stage 3: The person alternates sides with the paddle, maintaining a steady rhythm to navigate through the water."
+        ]
+    },
+    {
+        "Action Label": "Knitting",
+        "Scene Description": "human, knitting needles, yarn, indoor or cozy setting",
+        "Sub-Action Description": [
+            "Stage 1: A person holds knitting needles and yarn, setting up stitches on the needles to begin.",
+            "Stage 2: The person loops the yarn around one needle, creating a new stitch by pulling it through the previous stitch.",
+            "Stage 3: The person continues working with the needles and yarn, adding rows to the knitted piece."
+        ]
+    },
+    {
+        "Action Label": "Long Jump",
+        "Scene Description": "athlete, track, sand pit, starting line, outdoor setting",
+        "Sub-Action Description": [
+            "Stage 1: The athlete stands at the starting line, preparing to run towards the jump point.",
+            "Stage 2: The athlete sprints forward, building momentum and focusing on the jump ahead.",
+            "Stage 3: The athlete leaps from the jump point, extending their body mid-air, and lands in the sand pit, marking the jump distance."
+        ]
+    },
+    {
+        "Action Label": "Lunges",
+        "Scene Description": "human, open space, athletic or workout attire",
+        "Sub-Action Description": [
+            "Stage 1: A person stands upright with feet together, preparing to perform a lunge.",
+            "Stage 2: The person steps one foot forward, bending both knees to lower their body towards the ground while keeping the back leg straight.",
+            "Stage 3: The person pushes off the front foot to return to a standing position, completing the lunge and preparing to switch legs."
+        ]
+    },
+    {
+        "Action Label": "Military Parade",
+        "Scene Description": "soldiers, uniforms, parade ground, formation, flags",
+        "Sub-Action Description": [
+            "Stage 1: Soldiers stand in precise formation, preparing to begin marching on the parade ground.",
+            "Stage 2: The soldiers start marching in sync, maintaining formation and coordinated steps.",
+            "Stage 3: The soldiers continue marching down the parade route, some holding flags, while spectators watch the disciplined display."
+        ]
+    },
+    {
+        "Action Label": "Mixing",
+        "Scene Description": "human, mixing bowl or container, ingredients, spoon or whisk, indoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A person holds a mixing bowl or container, adding ingredients to it.",
+            "Stage 2: The person uses a spoon or whisk to stir or blend the ingredients in a circular motion.",
+            "Stage 3: The person continues mixing until the ingredients are well combined, with a uniform consistency."
+        ]
+    },
+    {
+        "Action Label": "Mopping Floor",
+        "Scene Description": "human, mop, bucket with water or cleaning solution, floor, indoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A person dips the mop into a bucket filled with water or cleaning solution, preparing to mop the floor.",
+            "Stage 2: The person wrings out excess liquid from the mop and places it on the floor.",
+            "Stage 3: The person moves the mop back and forth, cleaning the floor in sections."
+        ]
+    },
+    {
+        "Action Label": "Nunchucks",
+        "Scene Description": "human, nunchucks, open space, martial arts attire or casual clothing",
+        "Sub-Action Description": [
+            "Stage 1: A person holds a pair of nunchucks in one hand, preparing to start a sequence.",
+            "Stage 2: The person begins swinging the nunchucks around, performing controlled movements and spins.",
+            "Stage 3: The person demonstrates a series of maneuvers, skillfully rotating the nunchucks while maintaining focus and balance."
+        ]
+    },
+    {
+        "Action Label": "Parallel Bars",
+        "Scene Description": "gymnast, parallel bars, gymnasium, athletic attire",
+        "Sub-Action Description": [
+            "Stage 1: A gymnast grips the parallel bars, positioning their body above the bars and preparing to begin.",
+            "Stage 2: The gymnast moves through a series of controlled swings and holds, maintaining balance on the bars.",
+            "Stage 3: The gymnast performs a dismount, releasing the bars and landing on the mat below with a stable posture."
+        ]
+    },
+    {
+        "Action Label": "Pizza Tossing",
+        "Scene Description": "human, pizza dough, kitchen or pizzeria setting, flour, countertop",
+        "Sub-Action Description": [
+            "Stage 1: A person holds a ball of pizza dough, stretching it slightly by hand.",
+            "Stage 2: The person tosses the dough into the air, spinning it to create a round shape.",
+            "Stage 3: The person catches the dough as it lands, continuing to stretch and shape it for the pizza base."
+        ]
+    },
+    {
+        "Action Label": "Playing Cello",
+        "Scene Description": "human, cello, bow, chair, music stand (optional), indoor or concert setting",
+        "Sub-Action Description": [
+            "Stage 1: A person sits with the cello positioned between their knees, holding the bow in one hand and the cello's neck in the other.",
+            "Stage 2: The person draws the bow across the cello strings, producing sound while adjusting finger positions on the neck.",
+            "Stage 3: The person continues to play, moving the bow smoothly over the strings to create different notes and tones."
+        ]
+    },
+    {
+        "Action Label": "Playing Dhol",
+        "Scene Description": "human, dhol drum, sticks, outdoor or cultural setting",
+        "Sub-Action Description": [
+            "Stage 1: A person stands with the dhol drum strapped across their body, holding drumsticks in both hands.",
+            "Stage 2: The person begins striking the dhol with rhythmic beats, using one hand on each drumhead.",
+            "Stage 3: The person continues to play, creating lively and syncopated rhythms on the dhol as part of a performance."
+        ]
+    },
+    {
+        "Action Label": "Playing Flute",
+        "Scene Description": "human, flute, indoor or outdoor setting, seated or standing",
+        "Sub-Action Description": [
+            "Stage 1: A person holds the flute horizontally, positioning their fingers over the holes while bringing it to their lips.",
+            "Stage 2: The person blows into the flute, producing sound while pressing down on various holes to create notes.",
+            "Stage 3: The person continues playing, adjusting finger positions to play different melodies and tones on the flute."
+        ]
+    },
+    {
+        "Action Label": "Playing Piano",
+        "Scene Description": "human, piano or keyboard, indoor setting, sheet music (optional)",
+        "Sub-Action Description": [
+            "Stage 1: A person sits on a bench in front of the piano, positioning their hands over the keys.",
+            "Stage 2: The person begins pressing the keys, producing notes and chords in a smooth sequence.",
+            "Stage 3: The person continues playing, moving their hands across the keyboard to perform different melodies and harmonies."
+        ]
+    },
+    {
+        "Action Label": "Playing Sitar",
+        "Scene Description": "human, sitar, indoor or stage setting, seated position",
+        "Sub-Action Description": [
+            "Stage 1: A person sits cross-legged, holding the sitar upright with one hand positioned on the neck and the other near the strings.",
+            "Stage 2: The person plucks the strings with one hand while pressing down on the frets with the other, creating melodic sounds.",
+            "Stage 3: The person continues playing, moving their fingers across the frets to produce different notes and rhythms on the sitar."
+        ]
+    },
+    {
+        "Action Label": "Playing Tabla",
+        "Scene Description": "human, tabla drums (pair of drums), seated position, indoor or stage setting",
+        "Sub-Action Description": [
+            "Stage 1: A person sits cross-legged with the tabla positioned in front of them, placing hands over each drum.",
+            "Stage 2: The person strikes the drums with their fingers and palms, producing rhythmic sounds.",
+            "Stage 3: The person continues playing, using various hand techniques to create complex rhythms and tones on the tabla."
+        ]
+    },
+    {
+        "Action Label": "Playing Violin",
+        "Scene Description": "human, violin, bow, indoor or concert setting, seated or standing position",
+        "Sub-Action Description": [
+            "Stage 1: A person holds the violin on their shoulder, positioning the bow in one hand and placing their other hand on the fingerboard.",
+            "Stage 2: The person draws the bow across the strings, pressing fingers down on the fingerboard to create different notes.",
+            "Stage 3: The person continues playing, moving the bow smoothly over the strings to produce melodies and varied tones."
+        ]
+    },
+    {
+        "Action Label": "Pole Vault",
+        "Scene Description": "athlete, pole, track and field area, high bar, outdoor setting",
+        "Sub-Action Description": [
+            "Stage 1: An athlete grips the pole firmly, standing at the start of the runway and preparing for the vault.",
+            "Stage 2: The athlete runs forward, building momentum while positioning the pole towards the plant box near the bar.",
+            "Stage 3: The athlete plants the pole and vaults upward, clearing the bar before landing on the mat below."
+        ]
+    },
+    {
+        "Action Label": "Pull Ups",
+        "Scene Description": "human, pull-up bar, gym or outdoor setting, athletic attire",
+        "Sub-Action Description": [
+            "Stage 1: A person grasps the pull-up bar with both hands, arms fully extended and feet off the ground.",
+            "Stage 2: The person pulls themselves upward, bending their elbows and lifting their chin above the bar.",
+            "Stage 3: The person lowers themselves back down with control, returning to the starting position with arms extended."
+        ]
+    },
+    {
+        "Action Label": "Push Ups",
+        "Scene Description": "human, flat surface or mat, gym or outdoor setting, athletic attire",
+        "Sub-Action Description": [
+            "Stage 1: A person positions themselves face-down with hands placed shoulder-width apart on the ground and feet together, holding a plank position.",
+            "Stage 2: The person bends their elbows, lowering their chest towards the ground while keeping their body straight.",
+            "Stage 3: The person pushes back up to the starting position by extending their arms, completing one push-up."
+        ]
+    },
+    {
+        "Action Label": "Rafting",
+        "Scene Description": "group of people, raft, paddles, river or rapids, life jackets, outdoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A group sits inside the raft, holding paddles, preparing to navigate the river.",
+            "Stage 2: The group paddles in unison, steering through the water and maintaining balance as they encounter rapids.",
+            "Stage 3: The raft moves swiftly over the water, with the group actively paddling to maneuver through waves and obstacles."
+        ]
+    },
+    {
+        "Action Label": "Rope Climbing",
+        "Scene Description": "human, rope, indoor climbing gym or outdoor setting, athletic attire",
+        "Sub-Action Description": [
+            "Stage 1: A person grasps the rope with both hands, positioning their feet for support.",
+            "Stage 2: The person begins pulling themselves up the rope, alternating hand-over-hand while using their legs for leverage.",
+            "Stage 3: The person continues climbing, steadily advancing upward along the rope."
+        ]
+    },
+    {
+        "Action Label": "Rowing",
+        "Scene Description": "human, rowing boat, oars, water (lake or river), outdoor setting, life jacket (optional)",
+        "Sub-Action Description": [
+            "Stage 1: A person sits in a rowing boat on the water, gripping the oars with both hands, preparing to row.",
+            "Stage 2: The person pulls the oars back, propelling the boat forward as they lean backward slightly.",
+            "Stage 3: The person extends their arms forward, preparing for the next stroke as the boat glides through the water."
+        ]
+    },
+    {
+        "Action Label": "Shaving Beard",
+        "Scene Description": "human, shaving razor or electric shaver, bathroom mirror, sink, indoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A person stands in front of a mirror, applying shaving cream or preparing the electric shaver.",
+            "Stage 2: The person begins shaving, carefully moving the razor or shaver along the beard area.",
+            "Stage 3: The person finishes shaving, rinsing off their face to reveal a clean-shaven look."
+        ]
+    },
+    {
+        "Action Label": "Skijet",
+        "Scene Description": "human, jet ski, water (lake river or ocean), life jacket, outdoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A person sits on a stationary jet ski in the water, wearing a life jacket and holding the handlebars, preparing to start the engine.",
+            "Stage 2: The person starts the engine and begins to accelerate, moving forward and creating a wake behind the jet ski.",
+            "Stage 3: The person maneuvers the jet ski, turning and adjusting speed while navigating through the water."
+        ]
+    },
+    {
+        "Action Label": "Soccer Juggling",
+        "Scene Description": "human, soccer ball, open field or indoor space, casual or athletic attire",
+        "Sub-Action Description": [
+            "Stage 1: A person stands with a soccer ball on the ground, preparing to start juggling by balancing it on their foot.",
+            "Stage 2: The person kicks the ball gently upward, keeping it in the air with controlled taps using their feet and knees.",
+            "Stage 3: The person continues juggling, alternating between feet, knees, and other body parts to maintain the ball in the air."
+        ]
+    },
+    {
+        "Action Label": "Soccer Penalty",
+        "Scene Description": "human, soccer ball, goal, goalkeeper, soccer field",
+        "Sub-Action Description": [
+            "Stage 1: A player stands behind the soccer ball at the penalty spot, focusing on the goal as the goalkeeper prepares to defend.",
+            "Stage 2: The player approaches the ball, taking a shot with one foot aimed toward the goal.",
+            "Stage 3: The ball moves toward the goal as the goalkeeper reacts, attempting to block or save the shot."
+        ]
+    },
+    {
+        "Action Label": "Sumo Wrestling",
+        "Scene Description": "two sumo wrestlers, ring (dohyō), audience, traditional attire (mawashi)",
+        "Sub-Action Description": [
+            "Stage 1: Two sumo wrestlers face each other in the ring, crouching down in preparation for the match.",
+            "Stage 2: The wrestlers charge at each other, engaging in physical contact and attempting to push or throw their opponent.",
+            "Stage 3: One wrestler gains the advantage, driving the other out of the ring or forcing them to touch the ground, signaling the end of the match."
+        ]
+    },
+    {
+        "Action Label": "Swing",
+        "Scene Description": "human, swing set, outdoor playground or park, casual attire",
+        "Sub-Action Description": [
+            "Stage 1: A person sits on the swing seat, holding onto the chains or ropes, preparing to start swinging.",
+            "Stage 2: The person pushes off the ground or leans back and forth, building momentum to swing higher.",
+            "Stage 3: The person continues swinging back and forth, reaching a steady rhythm as they go higher in the air."
+        ]
+    },
+    {
+        "Action Label": "Table Tennis Shot",
+        "Scene Description": "human, table tennis paddle, table tennis ball, indoor setting with table tennis table, net",
+        "Sub-Action Description": [
+            "Stage 1: A player stands in a ready position, holding a table tennis paddle and focusing on the approaching ball.",
+            "Stage 2: The player swings the paddle towards the ball, aiming to make contact and direct the shot over the net.",
+            "Stage 3: The ball travels across the table towards the opponent, while the player prepares for the next move."
+        ]
+    },
+    {
+        "Action Label": "Tai Chi",
+        "Scene Description": "human, open space or indoor area, relaxed attire, calm atmosphere",
+        "Sub-Action Description": [
+            "Stage 1: A person stands in a relaxed stance, arms and hands positioned gently, preparing to begin Tai Chi movements.",
+            "Stage 2: The person performs slow, controlled movements, shifting their weight and extending their arms gracefully.",
+            "Stage 3: The person completes a series of flowing movements, focusing on balance, breathing, and maintaining a meditative posture."
+        ]
+    },
+    {
+        "Action Label": "Throw Discus",
+        "Scene Description": "athlete, discus, track and field area, outdoor setting",
+        "Sub-Action Description": [
+            "Stage 1: The athlete stands in the discus circle, holding the discus with one hand and preparing for the throw.",
+            "Stage 2: The athlete spins or pivots to build momentum, winding up the throw with focused posture.",
+            "Stage 3: The athlete releases the discus, extending their arm fully to send it flying through the air towards the target area."
+        ]
+    },
+    {
+        "Action Label": "Trampoline Jumping",
+        "Scene Description": "human, trampoline, outdoor or indoor setting, casual or athletic attire",
+        "Sub-Action Description": [
+            "Stage 1: A person stands on the trampoline, bending their knees slightly to prepare for the first jump.",
+            "Stage 2: The person jumps into the air, using the trampoline's bounce to reach a higher elevation.",
+            "Stage 3: The person lands back on the trampoline, bending their knees to absorb the impact and preparing for the next jump."
+        ]
+    },
+    {
+        "Action Label": "Typing",
+        "Scene Description": "human, computer or laptop keyboard, indoor setting, desk or table",
+        "Sub-Action Description": [
+            "Stage 1: A person sits at a desk with hands positioned over the keyboard, ready to start typing.",
+            "Stage 2: The person begins pressing the keys with both hands, typing in a steady rhythm.",
+            "Stage 3: The person continues typing, focusing on the screen as they input text."
+        ]
+    },
+    {
+        "Action Label": "Uneven Bars",
+        "Scene Description": "gymnast, uneven bars apparatus, gymnasium, athletic attire",
+        "Sub-Action Description": [
+            "Stage 1: A gymnast grips the lower bar, swinging their body to gain momentum.",
+            "Stage 2: The gymnast transitions smoothly between the lower and upper bars, performing a series of controlled swings and flips.",
+            "Stage 3: The gymnast completes the routine with a dismount, releasing from the bar and landing on the mat with balance."
+        ]
+    },
+    {
+        "Action Label": "Walking WithDog",
+        "Scene Description": "human, dog, leash, outdoor setting (such as a park or sidewalk), casual attire",
+        "Sub-Action Description": [
+            "Stage 1: A person holds the leash attached to the dog, both standing and ready to start walking.",
+            "Stage 2: The person and dog begin walking together, with the dog staying close or exploring slightly ahead.",
+            "Stage 3: The person continues to walk, keeping pace with the dog as they move through the outdoor environment."
+        ]
+    },
+    {
+        "Action Label": "Wall Pushups",
+        "Scene Description": "human, wall, indoor setting, athletic attire",
+        "Sub-Action Description": [
+            "Stage 1: A person stands facing a wall, placing their hands shoulder-width apart against it at chest level.",
+            "Stage 2: The person leans forward, bending their elbows and lowering their upper body towards the wall.",
+            "Stage 3: The person pushes back to the starting position by straightening their arms, completing one wall push-up."
+        ]
+    },
+    {
+        "Action Label": "Writing on Board",
+        "Scene Description": "human, chalkboard or whiteboard, marker or chalk, classroom or meeting room setting",
+        "Sub-Action Description": [
+            "Stage 1: A person stands in front of the board, holding chalk or a marker, preparing to write.",
+            "Stage 2: The person begins writing on the board, forming letters or symbols with steady hand movements.",
+            "Stage 3: The person continues writing, completing words or diagrams on the board as they explain or present."
+        ]
+    },
+    {
+        "Action Label": "Yo-Yo",
+        "Scene Description": "human, yo-yo, string, open space, casual attire",
+        "Sub-Action Description": [
+            "Stage 1: A person holds the yo-yo in their hand, with the string fully extended and ready to begin.",
+            "Stage 2: The person releases the yo-yo, allowing it to roll down the string toward the ground.",
+            "Stage 3: The yo-yo reaches the end of the string, and the person flicks their wrist to bring it back up, repeating the motion."
+        ]
+    }
+]

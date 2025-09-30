@@ -1,0 +1,578 @@
+[
+    {
+        "Action Label": "Bending [something] until it breaks",
+        "Scene Description": "human, indoor or outdoor setting, flexible object (like a stick or wire), casual attire, possibly with tools or workspace visible",
+        "Sub-Action Description": [
+            "A photo of a person gripping the ends of the object, preparing to bend it.",
+            "A photo of the person applying force, bending the object significantly.",
+            "A photo of the object snapping or breaking."
+        ]
+    },
+    {
+        "Action Label": "Closing [something]",
+        "Scene Description": "human, indoor setting, door or container, casual attire, possibly with other objects in the background",
+        "Sub-Action Description": [
+            "A photo of a person approaching a door or container, preparing to close it.",
+            "A photo of the person pushing or pulling the door or lid towards the closed position.",
+            "A photo of the person finishing the motion, with the door or container fully closed."
+        ]
+    },
+    {
+        "Action Label": "Covering [something] with [something]",
+        "Scene Description": "human, indoor or outdoor setting, object being covered (like a table or food), covering material (like a cloth or lid), casual attire",
+        "Sub-Action Description": [
+            "A photo of a person holding the covering material above the object, preparing to cover it.",
+            "A photo of the person placing the covering material down onto the object, starting to cover it.",
+            "A photo of the person finishing the action, with the object fully covered and the covering material in place."
+        ]
+    },
+    {
+        "Action Label": "Dropping [something] behind [something]",
+        "Scene Description": "human, indoor or outdoor setting, object being dropped (like a ball or package), a larger object or surface (like a couch or wall), casual attire",
+        "Sub-Action Description": [
+            "A photo of a person holding the object, preparing to drop it.",
+            "A photo of the person releasing the object, with it in the air just above the larger object.",
+            "A photo of the object landing behind the larger object, partially obscured from view."
+        ]
+    },
+    {
+        "Action Label": "Dropping [something] in front of [something]",
+        "Scene Description": "human, indoor or outdoor setting, object being dropped (like a toy or bag), another object (like a table or chair) in front of which the item is dropped, casual attire",
+        "Sub-Action Description": [
+            "A photo of a person holding the object, preparing to drop it in front of another object.",
+            "A photo of the person releasing the object, with it in mid-air as it descends.",
+            "A photo of the object landing on the ground in front of the larger object."
+        ]
+    },
+    {
+        "Action Label": "Dropping [something] into [something]",
+        "Scene Description": "human, indoor or outdoor setting, object being dropped (such as a coin ball or paper), another object (like a cup container or box) receiving the item, casual attire",
+        "Sub-Action Description": [
+            "A photo of a person holding the object above the container, preparing to drop it.",
+            "A photo of the person releasing the object, with it in mid-air heading towards the container.",
+            "A photo of the object landing inside the container, with the person observing the action."
+        ]
+    },
+    {
+        "Action Label": "Folding [something]",
+        "Scene Description": "human, indoor setting, item being folded (such as clothes paper or fabric), flat surface like a table or bed, casual attire",
+        "Sub-Action Description": [
+            "A photo of a person holding the item, preparing to fold it in half.",
+            "A photo of the person bringing the edges of the item together, beginning the fold.",
+            "A photo of the person completing the fold, neatly aligning the edges or creating a square/rectangle."
+        ]
+    },
+    {
+        "Action Label": "Holding [something]",
+        "Scene Description": "human, indoor or outdoor setting, object being held (such as a book cup tool or phone), neutral background or environment, casual attire",
+        "Sub-Action Description": [
+            "A photo of a person extending their hand towards the object, preparing to grab it.",
+            "A photo of the person gripping the object firmly with one or both hands, holding it in position.",
+            "A photo of the person holding the object steady, with the item resting in their hand or hands."
+        ]
+    },
+    {
+        "Action Label": "Holding [something] next to [something]",
+        "Scene Description": "human, indoor setting, one object being held (such as a book phone or drink) next to another object on a table, casual attire",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person holding the object while another item is placed on the table nearby.",
+            "Stage 2: A photo of the person bringing the object closer, getting it near the other item on the table.",
+            "Stage 3: A photo of the person holding the object next to the other item on the table, with both items positioned closely."
+        ]
+    },
+    {
+        "Action Label": "Letting [something] roll along a flat surface",
+        "Scene Description": "human, indoor or outdoor setting, object (such as a ball toy or bottle) on a flat surface (such as a floor or table), casual attire",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person placing the object on the flat surface, preparing to let it roll.",
+            "Stage 2: A photo of the person releasing the object, allowing it to begin rolling along the surface.",
+            "Stage 3: A photo of the object rolling along the flat surface."
+        ]
+    },
+    {
+        "Action Label": "Letting [something] roll down a slanted surface",
+        "Scene Description": "[something], slanted surface, person (optional), hands (optional)",
+        "Sub-Action Description": [
+            "Stage 1: The person places [something] at the top of a slanted surface.",
+            "Stage 2: [Something] begins to roll down the surface, gaining momentum.",
+            "Stage 3: [Something] continues rolling down the slanted surface, possibly reaching the bottom."
+        ]
+    },
+    {
+        "Action Label": "Lifting a surface with [something] on it but not enough for it to slide down",
+        "Scene Description": "human, indoor or outdoor setting, surface (such as a tray board or flat object) with another item (such as a cup plate or box) placed on it, casual attire",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person preparing to lift the surface, holding it from the edge while the object remains stable on top.",
+            "Stage 2: A photo of the person slightly lifting the surface, ensuring the object doesn't slide down.",
+            "Stage 3: A photo of the person maintaining the lifted surface at an angle, keeping the object balanced and stable without sliding."
+        ]
+    },
+    {
+        "Action Label": "Lifting [something] with [something] on it",
+        "Scene Description": "human, indoor or outdoor setting, object (such as a box tray or bucket) being lifted with another object placed on top of it, casual attire",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person preparing to lift the object, with another item placed securely on top.",
+            "Stage 2: A photo of the person lifting the object, ensuring the item on top remains balanced.",
+            "Stage 3: A photo of the person holding the lifted object, with the item still positioned on top, maintaining stability."
+        ]
+    },
+    {
+        "Action Label": "Moving away from [something] with your camera",
+        "Scene Description": "human, outdoor or indoor setting, camera (such as a smartphone or professional camera) in hand, focus on moving away from an object or scene, casual attire",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person standing near an object, holding the camera and preparing to move away.",
+            "Stage 2: A photo of the person beginning to step backward, with the camera still focused on the object or scene.",
+            "Stage 3: A photo of the person continuing to move away, the camera now capturing a wider perspective as the distance increases from the object."
+        ]
+    },
+    {
+        "Action Label": "Moving [something] across a surface until it falls down",
+        "Scene Description": "human, indoor or outdoor setting, object (such as a book cup or toy) on a flat surface (like a table or floor), casual attire",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person pushing or sliding the object across the surface, beginning to move it.",
+            "Stage 2: A photo of the object continuing to slide, with the person guiding it across the surface.",
+            "Stage 3: A photo of the object reaching the edge of the surface, falling off or toppling down."
+        ]
+    },
+    {
+        "Action Label": "Moving [something] and [something] closer to each other",
+        "Scene Description": "human, indoor or outdoor setting, two objects (such as two cups books or toys), the objects initially separated, person manipulating them, casual attire",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person positioning one object and preparing to move the other closer.",
+            "Stage 2: A photo of the person moving one object closer to the other, with the distance decreasing.",
+            "Stage 3: A photo of the objects now positioned near each other, almost touching, with the person holding one or both."
+        ]
+    },
+    {
+        "Action Label": "Moving [something] and [something] so they collide with each other",
+        "Scene Description": "human, indoor or outdoor setting, two objects (such as balls blocks or cups), objects being moved toward each other, person involved in the action, casual attire",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person positioning the objects, preparing to move them.",
+            "Stage 2: A photo of the person pushing or sliding the objects, with both moving toward each other.",
+            "Stage 3: A photo of the objects colliding with each other, creating contact."
+        ]
+    },
+    {
+        "Action Label": "Moving [something] down",
+        "Scene Description": "human, indoor or outdoor setting, object (such as a book box or piece of equipment) being moved down, flat surface or space beneath, person involved in the action, casual attire",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person preparing to lower the object, holding it at an elevated position.",
+            "Stage 2: A photo of the person actively moving the object downward, with the object in motion.",
+            "Stage 3: A photo of the object resting at a lower position, with the person still holding or releasing it."
+        ]
+    },
+    {
+        "Action Label": "Moving [something] up",
+        "Scene Description": "human, indoor or outdoor setting, object (such as a box book or tool) being moved up, flat surface or space above, person involved in the action, casual attire",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person preparing to lift the object, holding it at a lower position.",
+            "Stage 2: A photo of the person actively moving the object upward, with the object in motion.",
+            "Stage 3: A photo of the object now positioned higher, with the person holding it."
+        ]
+    },
+    {
+        "Action Label": "Plugging [something] into [something]",
+        "Scene Description": "[something], [something], person, hands",
+        "Sub-Action Description": [
+            "Stage 1: The person holds [something] in their hands, preparing to connect it to [something].",
+            "Stage 2: The person aligns [something] with the input port of [something].",
+            "Stage 3: The person pushes [something] into [something], completing the connection."
+        ]
+    },
+    {
+        "Action Label": "Poking a hole into [something soft]",
+        "Scene Description": "human, indoor or outdoor setting, soft material (such as dough foam fabric or clay), tool for poking (like a finger stick or sharp object), person involved in the action, casual attire",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person preparing to poke the soft material, holding the tool close to it.",
+            "Stage 2: A photo of the person applying pressure or starting the poke, with the tool touching the surface.",
+            "Stage 3: A photo of the person completing the action, with a visible hole in the soft material."
+        ]
+    },
+    {
+        "Action Label": "Poking [something] so lightly that it doesn't or almost doesn't move",
+        "Scene Description": "human, indoor or outdoor setting, object or surface (such as a cushion small toy  or fabric), finger or light tool (such as a pencil or stick), person involved in the action, casual attire",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person holding the tool or finger near the object, preparing to poke lightly.",
+            "Stage 2: A photo of the person applying a light touch to the object, with minimal movement or disturbance.",
+            "Stage 3: A photo of the object still in place, showing only a slight indentation or no movement."
+        ]
+    },
+    {
+        "Action Label": "Poking [something] so that it falls over",
+        "Scene Description": "human, indoor or outdoor setting, object (such as a bottle  toy or cup), finger or tool used for poking, person involved in the action, casual attire",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person positioning their finger or tool near the object, preparing to poke it.",
+            "Stage 2: A photo of the person applying force to the object, causing it to tilt or wobble.",
+            "Stage 3: A photo of the object now fallen over, with the person standing nearby after the poke."
+        ]
+    },
+    {
+        "Action Label": "Pouring [something] into [something]",
+        "Scene Description": "human, container (such as a bottle cup or jug), receiving container (such as a glass bowl or pot), liquid or substance being poured (like water juice or flour), kitchen or indoor setting, person involved in the action, casual attire",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person holding a container filled with the substance, aiming to pour it into the receiving container.",
+            "Stage 2: A photo of the person tilting the container, beginning to pour the substance into the receiving container.",
+            "Stage 3: A photo of the substance being fully poured into the receiving container, with the person finishing the action."
+        ]
+    },
+    {
+        "Action Label": "Pouring [something] into [something] until it overflows",
+        "Scene Description": "human, container (such as a bottle jug or pitcher), receiving container (such as a glass bowl or cup), liquid or substance being poured (like water juice or sand), overflow of the substance, kitchen or indoor setting, person involved in the action, casual attire",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person holding a container filled with the substance, about to pour it into the receiving container.",
+            "Stage 2: A photo of the person pouring the substance into the receiving container, as the liquid or material starts to fill the container.",
+            "Stage 3: A photo of the container overflowing with the substance spilling out, with the person still holding the pouring container."
+        ]
+    },
+    {
+        "Action Label": "Pouring [something] onto [something]",
+        "Scene Description": "human, container (such as a bottle jug or pitcher), surface (such as a table plate or pan), liquid or substance being poured (like water syrup or flour), kitchen or indoor setting, person involved in the action, casual attire",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person holding the container filled with the substance, preparing to pour it onto the surface.",
+            "Stage 2: A photo of the person tilting the container, beginning to pour the substance onto the surface.",
+            "Stage 3: A photo of the substance fully poured onto the surface."
+        ]
+    },
+    {
+        "Action Label": "Pretending to be tearing [something that is not tearable]",
+        "Scene Description": "human, untearable object (such as a plastic bag hard paper or metal), hands, indoor or casual setting, person in action, no visible tears, exaggerated posture or facial expression",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person holding the untearable object with both hands, preparing to pretend to tear it.",
+            "Stage 2: A photo of the person pulling the object apart with an exaggerated motion, straining their hands as if trying to tear it.",
+            "Stage 3: A photo of the person looking at the unbroken object, maintaining the dramatic posture as if they have successfully torn it, though it remains intact."
+        ]
+    },
+    {
+        "Action Label": "Pretending to close [something] without actually closing it",
+        "Scene Description": "human, object being closed (such as a door lid or drawer), hands, indoor setting, person in action, casual attire, no movement of the object, exaggerated motion",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person standing near the object, preparing to close it with both hands.",
+            "Stage 2: A photo of the person pushing or pulling the object as if closing it, but the object remains in the same position.",
+            "Stage 3: A photo of the person stepping back, maintaining the gesture of closing, but the object is still open, with no visible change."
+        ]
+    },
+    {
+        "Action Label": "Pretending to pick [something] up",
+        "Scene Description": "human, object (such as a pen toy or small item), hands, indoor or casual setting, person in action, exaggerated movement, no actual interaction with the object",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person reaching down toward the object, with hands positioned as if to pick it up.",
+            "Stage 2: A photo of the person mimicking the act of grasping the object, but not making contact.",
+            "Stage 3: A photo of the person with hands still posed as if holding the object, but the object remains untouched on the ground."
+        ]
+    },
+    {
+        "Action Label": "Pretending to put [something] next to [something]",
+        "Scene Description": "human, object 1, object 2, hands, indoor or casual setting, no contact between objects, exaggerated motion",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person holding object 1 in one hand, preparing to place it near object 2.",
+            "Stage 2: A photo of the person moving object 1 towards object 2, with hands positioned as if to place it down, but not making contact.",
+            "Stage 3: A photo of the person stepping back, maintaining the gesture of placing the object next to object 2, but the object remains in hand, with no change in the arrangement of the two objects."
+        ]
+    },
+    {
+        "Action Label": "Pretending to spread air onto [something]",
+        "Scene Description": "human, object (such as paper a plant or a fan), hands, no actual airflow, exaggerated gesture, indoor or outdoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person holding their hands near the object, in a position as if they are about to spread air towards it.",
+            "Stage 2: A photo of the person moving their hands slowly towards the object, mimicking the motion of blowing air, without any actual airflow.",
+            "Stage 3: A photo of the person standing back, hands still extended in the air, with the object unaffected and no visible change in its state."
+        ]
+    },
+    {
+        "Action Label": "Pretending to take [something] out of [something]",
+        "Scene Description": "human, object 1 (such as a bag box or drawer), object 2 (item being taken out), hands, indoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person standing next to object 1, reaching toward the item inside, with their hands positioned as if to pull it out.",
+            "Stage 2: A photo of the person mimicking the action of pulling out object 2, holding the item but not actually removing it from object 1.",
+            "Stage 3: A photo of the person holding the empty hands, but object 2 remains inside object 1 without any actual removal."
+        ]
+    },
+    {
+        "Action Label": "Pulling [something] onto [something]",
+        "Scene Description": "human, object 1 (such as a blanket sheet or cover), object 2 (surface to pull onto), hands, indoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person gripping the edge of object 1, ready to pull it across object 2, with both hands positioned near the surface.",
+            "Stage 2: A photo of the person starting to pull object 1 towards object 2, with visible tension on the fabric or material being pulled.",
+            "Stage 3: A photo of the person successfully pulling object 1 onto object 2, with the object now in place on top of the surface."
+        ]
+    },
+    {
+        "Action Label": "Pulling two ends of [something] so that it gets stretched",
+        "Scene Description": "human, object (such as a rope fabric or elastic band), hands, indoor or outdoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person gripping both ends of object, preparing to pull it in opposite directions, with tension building.",
+            "Stage 2: A photo of the person pulling the ends of object apart, with visible stretch in the material as it begins to elongate.",
+            "Stage 3: A photo of the person holding the fully stretched object, maintaining the tension with both hands while it is taut."
+        ]
+    },
+    {
+        "Action Label": "Pulling two ends of [something] so that it separates into two pieces",
+        "Scene Description": "human, object (such as paper fabric rope or a similar item), hands, indoor or outdoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person gripping both ends of object, preparing to pull them apart with hands positioned at opposite ends.",
+            "Stage 2: A photo of the person pulling the ends of object, creating visible tension as the material begins to separate.",
+            "Stage 3: A photo of the object fully separated into two pieces, with the person holding each half in their hands."
+        ]
+    },
+    {
+        "Action Label": "Pushing [something] from left to right",
+        "Scene Description": "human, object (such as a box cart or piece of furniture), floor, indoor or outdoor setting, hands",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person placing hands on an object, getting ready to push it from left to right.",
+            "Stage 2: A photo of the person applying force with both hands, pushing the object from left to right across the surface.",
+            "Stage 3: A photo of the object moving towards the right side, with the person continuing to push it along the surface."
+        ]
+    },
+    {
+        "Action Label": "Pushing [something] off of [something]",
+        "Scene Description": "human, object being pushed, surface (e.g. table shelf or counter), indoor setting, hands, surrounding items",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person placing hands on an object on a surface, preparing to push it off.",
+            "Stage 2: A photo of the person applying force, pushing the object towards the edge of the surface.",
+            "Stage 3: A photo of the object falling off the surface, with the person still in the process of pushing it."
+        ]
+    },
+    {
+        "Action Label": "Pushing [something] so that it falls off the table",
+        "Scene Description": "human, object being pushed, table, hands, surrounding items, indoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person with their hands placed on an object on a table, preparing to push it.",
+            "Stage 2: A photo of the person pushing the object towards the edge of the table.",
+            "Stage 3: A photo of the object falling off the table as the person continues to push."
+        ]
+    },
+    {
+        "Action Label": "Pushing [something] so that it slightly moves",
+        "Scene Description": "human, object being pushed, table, hands, surrounding items, indoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person with their hands placed gently on an object on a surface, preparing to push.",
+            "Stage 2: A photo of the person exerting a light force, causing the object to slightly shift.",
+            "Stage 3: A photo of the object in its new, slightly moved position on the surface."
+        ]
+    },
+    {
+        "Action Label": "Putting [number of] [something] onto [something]",
+        "Scene Description": "[number of] objects, surface (e.g. table shelf), human hands, surrounding items, indoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person holding [number of] [something], preparing to place it onto a surface.",
+            "Stage 2: A photo of the person moving the [something] towards the surface, positioning it carefully.",
+            "Stage 3: A photo of the [number of] [something] resting on the surface, placed neatly in position."
+        ]
+    },
+    {
+        "Action Label": "Putting [something] and [something] on the table",
+        "Scene Description": "[something], [something], table, human hands, surrounding items, indoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person holding [something] and [something], preparing to place them on the table.",
+            "Stage 2: A photo of the person moving [something] and [something] towards the table, adjusting the placement.",
+            "Stage 3: A photo of [something] and [something] resting on the table, positioned neatly."
+        ]
+    },
+    {
+        "Action Label": "Putting [something] onto a slanted surface but it doesn't glide down",
+        "Scene Description": "[something], slanted surface, human hands, indoor or outdoor setting, nearby objects",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person holding [something] and positioning it near the slanted surface.",
+            "Stage 2: A photo of the person gently placing [something] onto the slanted surface, ensuring it remains in place.",
+            "Stage 3: A photo showing [something] resting on the slanted surface without moving, as the angle prevents it from sliding."
+        ]
+    },
+    {
+        "Action Label": "Putting [something] onto [something]",
+        "Scene Description": "[something], [something], surface, human hands, indoor or outdoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person holding [something] and approaching [something] on a flat surface.",
+            "Stage 2: A photo of the person gently placing [something] onto [something] on the surface.",
+            "Stage 3: A photo showing [something] resting on top of [something], positioned securely on the surface."
+        ]
+    },
+    {
+        "Action Label": "Putting [something similar to other things that are already on the table]",
+        "Scene Description": "[something similar], [other things], table, human hands, indoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person holding [something similar] near a table with other similar items on it.",
+            "Stage 2: A photo of the person placing [something similar] next to the other items already on the table.",
+            "Stage 3: A photo showing [something similar] positioned on the table alongside the other similar items."
+        ]
+    },
+    {
+        "Action Label": "Showing a photo of [something] to the camera",
+        "Scene Description": "camera, photo, human hands, indoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A photo of a person holding [something] in front of them, preparing to show it to the camera.",
+            "Stage 2: A photo of the person tilting [something] towards the camera, aligning it with the viewfinder.",
+            "Stage 3: A photo of [something] clearly visible in the camera frame, being shown to the camera."
+        ]
+    },
+    {
+        "Action Label": "Showing [something] behind [something]",
+        "Scene Description": "human, [something], [something], background",
+        "Sub-Action Description": [
+            "Stage 1: A person holds [something] behind [something], with [something] partially visible.",
+            "Stage 2: The person positions [something] more clearly behind [something].",
+            "Stage 3: [Something] is clearly shown behind [something]."
+        ]
+    },
+    {
+        "Action Label": "[Something] colliding with [something] and both are being deflected",
+        "Scene Description": "[something], [something], background",
+        "Sub-Action Description": [
+            "Stage 1: [Something] moves towards [something] with momentum, approaching each other.",
+            "Stage 2: [Something] and [something] collide, creating an impact that causes both to deflect.",
+            "Stage 3: Both [something] and [something] move away from the point of impact, deflecting in opposite directions."
+        ]
+    },
+    {
+        "Action Label": "Spilling [something] next to [something]",
+        "Scene Description": "[something], [something] (container or object), surface, person (optional)",
+        "Sub-Action Description": [
+            "Stage 1: The person holds [something] near [something] on a flat surface.",
+            "Stage 2: [Something] is accidentally tipped over or tilted, spilling onto the surface next to [something].",
+            "Stage 3: [Something] spills out and spreads near [something]."
+        ]
+    },
+    {
+        "Action Label": "Spilling [something] onto [something]",
+        "Scene Description": "[something], [something], surface",
+        "Sub-Action Description": [
+            "Stage 1: [Something] is held above [something], positioned over a flat surface.",
+            "Stage 2: [Something] begins to spill, moving downward toward [something].",
+            "Stage 3: [Something] spills onto [something], spreading across its surface."
+        ]
+    },
+    {
+        "Action Label": "Spinning [something] that quickly stops spinning",
+        "Scene Description": "[something], surface, hand",
+        "Sub-Action Description": [
+            "Stage 1: [Something] is held in hand, prepared for spinning.",
+            "Stage 2: [Something] begins to spin rapidly on a flat surface.",
+            "Stage 3: [Something] comes to a sudden stop, motion ceases."
+        ]
+    },
+    {
+        "Action Label": "Spreading [something] onto [something]",
+        "Scene Description": "[something], surface, hand or tool",
+        "Sub-Action Description": [
+            "Stage 1: [Something] is held or placed near the surface to be spread.",
+            "Stage 2: [Something] is applied to the surface using a hand or tool.",
+            "Stage 3: [Something] is evenly spread across the surface."
+        ]
+    },
+    {
+        "Action Label": "Squeezing [something]",
+        "Scene Description": "[something], hand",
+        "Sub-Action Description": [
+            "Stage 1: [Something] is held firmly in one or both hands, prepared to be squeezed.",
+            "Stage 2: [Hands] apply pressure to [something], causing it to compress.",
+            "Stage 3: [Something] is visibly deformed as pressure is maintained or released."
+        ]
+    },
+    {
+        "Action Label": "Stuffing [something] into [something]",
+        "Scene Description": "[something], [something else], hand",
+        "Sub-Action Description": [
+            "Stage 1: [Something] is held in one hand and positioned near the opening of [something else].",
+            "Stage 2: [Something] is pushed into [something else], fitting partially or fully.",
+            "Stage 3: [Something] is completely inside [something else], with the opening possibly closed or secured."
+        ]
+    },
+    {
+        "Action Label": "Taking [something] from [somewhere]",
+        "Scene Description": "[something], [somewhere], hand",
+        "Sub-Action Description": [
+            "Stage 1: [Something] is visible in [somewhere], and a hand approaches it.",
+            "Stage 2: The hand grips or picks up [something] from [somewhere].",
+            "Stage 3: [Something] is lifted or moved away from [somewhere], now held in the hand."
+        ]
+    },
+    {
+        "Action Label": "Tearing [something] into two pieces",
+        "Scene Description": "[something], two pieces, hand",
+        "Sub-Action Description": [
+            "Stage 1: The person holds [something] in their hands, preparing to tear it.",
+            "Stage 2: The person applies force with both hands, starting to tear [something].",
+            "Stage 3: [Something] is torn into two separate pieces, held in each hand."
+        ]
+    },
+    {
+        "Action Label": "Tilting [something] with [something] on it slightly so it doesn't fall down",
+        "Scene Description": "[something], [something] on top, hand, slight tilt",
+        "Sub-Action Description": [
+            "Stage 1: The person holds [something] flat with [something] resting on it.",
+            "Stage 2: The person tilts [something] slightly to one side, adjusting its angle.",
+            "Stage 3: [something] remains tilted, with [something] on top, but stable and not falling."
+        ]
+    },
+    {
+        "Action Label": "Tilting [something] with [something] on it until it falls off",
+        "Scene Description": "[something] (object), [something] (item or object on it), surface",
+        "Sub-Action Description": [
+            "Stage 1: [Something] is placed on a flat surface with [something] on top of it.",
+            "Stage 2: [Something] is tilted carefully, causing [something] to begin to shift.",
+            "Stage 3: [Something] tilts further, and [something] falls off as it reaches a tipping point."
+        ]
+    },
+    {
+        "Action Label": "Tipping [something] with [something in it] over, so [something in it] falls out",
+        "Scene Description": "[something], [something in it], surface, hand",
+        "Sub-Action Description": [
+            "Stage 1: The person holds [something] upright, with [something in it] inside.",
+            "Stage 2: The person begins to tilt [something] over, starting the tipping motion.",
+            "Stage 3: [something in it] falls out as [something] is fully tipped over."
+        ]
+    },
+    {
+        "Action Label": "Turning the camera downwards while filming [something]",
+        "Scene Description": "camera, [something], surface, person (if applicable)",
+        "Sub-Action Description": [
+            "Stage 1: The camera is aimed at [something] with a horizontal angle.",
+            "Stage 2: The camera begins to tilt downwards, moving away from its original horizontal position.",
+            "Stage 3: The camera finishes turning downwards, now focused on a lower part of [something] or the surface below."
+        ]
+    },
+    {
+        "Action Label": "Turning the camera left while filming [something]",
+        "Scene Description": "camera, [something], surface, person (if applicable)",
+        "Sub-Action Description": [
+            "Stage 1: The camera is focused on [something] with a straight-on or rightward angle.",
+            "Stage 2: The camera begins to rotate left, shifting its angle away from the original position.",
+            "Stage 3: The camera finishes turning left, capturing [something] from a new angle, now more to the left."
+        ]
+    },
+    {
+        "Action Label": "Turning the camera upwards while filming [something]",
+        "Scene Description": "camera, [something], ceiling/sky (if applicable), surface, person (if applicable)",
+        "Sub-Action Description": [
+            "Stage 1: The camera is aimed at [something], capturing it at eye level or from a downward angle.",
+            "Stage 2: The camera tilts upwards, shifting its field of view towards the upper part of the scene.",
+            "Stage 3: The camera reaches its upward position, now focused on the upper portion of [something] or the sky/ceiling."
+        ]
+    },
+    {
+        "Action Label": "Twisting (wringing) [something] wet until water comes out",
+        "Scene Description": "[something], person, water, surface (if applicable), hands",
+        "Sub-Action Description": [
+            "Stage 1: The person holds [something] in their hands, and it appears soaked with water.",
+            "Stage 2: The person begins to twist [something], applying pressure to wring out the water.",
+            "Stage 3: As the twisting motion continues, water begins to drip or pour out from [something], with the fabric visibly releasing moisture."
+        ]
+    },
+    {
+        "Action Label": "Twisting [something]",
+        "Scene Description": "[something], person, hands",
+        "Sub-Action Description": [
+            "Stage 1: The person holds [something] with both hands, preparing to twist it.",
+            "Stage 2: The person begins to twist [something], rotating it in one direction.",
+            "Stage 3: The twisting action continues, with [something] visibly turning or being deformed as a result of the motion."
+        ]
+    },
+    {
+        "Action Label": "Uncovering [something]",
+        "Scene Description": "[something], person, hands",
+        "Sub-Action Description": [
+            "Stage 1: The person begins by lifting or pulling away the covering material from [something].",
+            "Stage 2: The person continues pulling the covering back, revealing more of [something].",
+            "Stage 3: The covering is fully removed, leaving [something] fully exposed."
+        ]
+    }
+]

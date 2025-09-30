@@ -1,0 +1,578 @@
+[
+    {
+        "Action Label": "air drumming",
+        "Scene Description": "human, drumsticks, imagined drum set",
+        "Sub-Action Description": [
+            "A photo of a person holding drumsticks, poised to strike an imagined drum set.",
+            "A photo of a person energetically striking down with drumsticks, simulating hitting a snare drum.",
+            "A photo of a person with drumsticks in both hands, mimicking the action of hitting cymbals, with an expressive posture."
+        ]
+    },
+    {
+        "Action Label": "arm wrestling",
+        "Scene Description": "table, two humans, chairs",
+        "Sub-Action Description": [
+            "A photo of two people sitting at a table, gripping each other's hand, preparing to arm wrestle.",
+            "A photo of two people intensely arm wrestling, with one person's arm starting to bend backward.",
+            "A photo of the conclusion of an arm wrestling match, with one person's arm pinned down to the table while the other raises their arm in victory."
+        ]
+    },
+    {
+        "Action Label": "beatboxing",
+        "Scene Description": "human, microphone",
+        "Sub-Action Description": [
+            "A photo of a person standing with a microphone close to their mouth, preparing to start beatboxing.",
+            "A photo of a person actively using the microphone to amplify the complex rhythms and beats produced by their mouth.",
+            "A photo of a person finishing their beatboxing performance, pulling the microphone away slightly, with a focused expression."
+        ]
+    },
+    {
+        "Action Label": "biking through snow",
+        "Scene Description": "bicycle, human, snowy path, trees",
+        "Sub-Action Description": [
+            "A photo of a person on a bicycle at the start of a snowy path, preparing to ride.",
+            "A photo of a person pedaling a bicycle through deep snow, with snow flying around the tires.",
+            "A photo of a person continuing their ride on a snow-covered path, navigating around snow-covered trees."
+        ]
+    },
+    {
+        "Action Label": "blowing glass",
+        "Scene Description": "human, glassblowing pipe, furnace, molten glass",
+        "Sub-Action Description": [
+            "A photo of a person holding a glassblowing pipe, gathering molten glass from a furnace.",
+            "A photo of a person blowing into the pipe, shaping the hot, molten glass into a form.",
+            "A photo of a person rotating the pipe, refining the shape of the glass object as it cools."
+        ]
+    },
+    {
+        "Action Label": "blowing out candles",
+        "Scene Description": "human, birthday cake, candles, table",
+        "Sub-Action Description": [
+            "A photo of a person leaning over a birthday cake with lit candles, positioned on a table, preparing to blow.",
+            "A photo of a person actively blowing towards the candles, with some candles extinguished and smoke rising.",
+            "A photo of the person sitting back with a smile, all candles out, with smoke trails above the cake."
+        ]
+    },
+    {
+        "Action Label": "bowling",
+        "Scene Description": "human, bowling ball, bowling pins, bowling lane",
+        "Sub-Action Description": [
+            "A photo of a person standing at the start of a bowling lane, holding a bowling ball and aiming.",
+            "A photo of a person in the motion of swinging the bowling ball down the lane.",
+            "A photo of a person watching the rolling ball as it approaches the pins at the end of the lane."
+        ]
+    },
+    {
+        "Action Label": "breakdancing",
+        "Scene Description": "human, dance floor, stereo",
+        "Sub-Action Description": [
+            "A photo of a person standing on a dance floor, getting into an initial dance pose with a stereo nearby.",
+            "A photo of a person performing a dynamic breakdancing move, such as spinning on the floor or freezing in a handstand.",
+            "A photo of a person concluding their routine, possibly striking a final pose with arms extended or kneeling."
+        ]
+    },
+    {
+        "Action Label": "bungee jumping",
+        "Scene Description": "human, bungee cord, bridge, river below",
+        "Sub-Action Description": [
+            "A photo of a person standing on the edge of a bridge, securely attached to a bungee cord, preparing to jump.",
+            "A photo of a person in mid-air, just after jumping off the bridge, with the river below visible.",
+            "A photo of a person rebounding upward after the initial plunge, with the bungee cord stretched."
+        ]
+    },
+    {
+        "Action Label": "catching or throwing baseball",
+        "Scene Description": "human, baseball, baseball glove, baseball field",
+        "Sub-Action Description": [
+            "A photo of a person winding up to throw a baseball, with focus and determination on their face.",
+            "A photo of a person in the act of releasing the baseball, with the ball in mid-flight and the field in the background.",
+            "A photo of another person preparing to catch the baseball, glove extended, eyes on the approaching ball."
+        ]
+    },
+    {
+        "Action Label": "cheerleading",
+        "Scene Description": "humans, pom-poms, cheerleading uniforms, sports field",
+        "Sub-Action Description": [
+            "A photo of cheerleaders in uniform, holding pom-poms, forming a starting formation on a sports field.",
+            "A photo of cheerleaders performing a routine, featuring jumps and stunts, with some in mid-air.",
+            "A photo of the cheerleaders concluding their routine, striking a final pose with arms raised and smiles."
+        ]
+    },
+    {
+        "Action Label": "cleaning floor",
+        "Scene Description": "human, mop, bucket, floor",
+        "Sub-Action Description": [
+            "A photo of a person pushing the mop to cover different sections of the floor.",
+            "A photo of a person moving the mop across the floor in straight lines.",
+            "A photo of a person pushing the mop to cover different sections of the floor."
+        ]
+    },
+    {
+        "Action Label": "contact juggling",
+        "Scene Description": "human, clear sphere, open space",
+        "Sub-Action Description": [
+            "A photo of a person holding a contact juggling ball, preparing to perform contact juggling.",
+            "A photo of a person balancing the ball on the back of their hand, carefully controlling its movement.",
+            "A photo of a person smoothly rolling the ball across their arms, maintaining contact throughout."
+        ]
+    },
+    {
+        "Action Label": "cooking chicken",
+        "Scene Description": "human, raw chicken, kitchen, cooking utensils",
+        "Sub-Action Description": [
+            "A photo of a person seasoning raw chicken in a kitchen, with various spices and cooking utensils around.",
+            "A photo of a person cooking chicken in a pan, flipping it over to ensure even cooking.",
+            "A photo of a person serving the cooked chicken onto a plate, with the golden-brown chicken ready to be eaten."
+        ]
+    },
+    {
+        "Action Label": "country line dancing",
+        "Scene Description": "humans, dance floor, cowboy hats, country music band",
+        "Sub-Action Description": [
+            "A photo of a group of people standing in lines on a dance floor, wearing cowboy hats, ready to start dancing.",
+            "A photo of the dancers performing synchronized steps and claps, with a country music band playing in the background.",
+            "A photo of the dancers spinning and interacting with each other, showcasing traditional line dancing moves."
+        ]
+    },
+    {
+        "Action Label": "curling hair",
+        "Scene Description": "human, curling iron, mirror, hair products",
+        "Sub-Action Description": [
+            "A photo of a person sectioning straight hair and preparing a curling iron near a mirror.",
+            "A photo of a person wrapping a section of hair around the hot barrel of the curling iron, focusing intently.",
+            "A photo of a person releasing a newly curled lock of hair, with other curls visible, styling with hair products."
+        ]
+    },
+    {
+        "Action Label": "deadlifting",
+        "Scene Description": "human, barbell, weight plates, gym",
+        "Sub-Action Description": [
+            "A photo of a person squatting down, gripping a loaded barbell on the floor of a gym.",
+            "A photo of a person lifting the barbell off the ground, maintaining a straight back and engaged core.",
+            "A photo of a person standing upright with the barbell held in front of their thighs, completing the lift."
+        ]
+    },
+    {
+        "Action Label": "doing nails",
+        "Scene Description": "human, nail polish, manicure tools, table",
+        "Sub-Action Description": [
+            "A photo of a person sitting at a table, examining a hand, with manicure tools and nail polish nearby.",
+            "A photo of a person applying nail polish carefully to fingernails, showing a precise brush stroke.",
+            "A photo of a person finishing the manicure, possibly applying a top coat or inspecting the quality of the polish."
+        ]
+    },
+    {
+        "Action Label": "dribbling basketball",
+        "Scene Description": "human, basketball, basketball court",
+        "Sub-Action Description": [
+            "A photo of a person preparing to dribble, crouching slightly with one hand on the basketball on a court.",
+            "A photo of a person in the act of dribbling the basketball, with the ball mid-bounce and eyes focused forward.",
+            "A photo of a person continuing to dribble while maneuvering around the court, possibly heading towards the basket."
+        ]
+    },
+    {
+        "Action Label": "driving tractor",
+        "Scene Description": "human, tractor, open field, farm equipment",
+        "Sub-Action Description": [
+            "A photo of a person climbing into the tractor, situated in an open field with various farm equipment around.",
+            "A photo of a person seated in the tractor, hands on the controls, beginning to drive across the field.",
+            "A photo of a person maneuvering the tractor, actively working the land or transporting farm goods."
+        ]
+    },
+    {
+        "Action Label": "drop kicking",
+        "Scene Description": "human, open space",
+        "Sub-Action Description": [
+            "A photo of a person running towards another person, preparing to perform a drop kick.",
+            "A photo of the person jumping and kicking their foot forward, aiming at the approaching person.",
+            "A photo of the fallen person after the drop kick on the ground."
+        ]
+    },
+    {
+        "Action Label": "dying hair",
+        "Scene Description": "human, hair dye, gloves, mirror",
+        "Sub-Action Description": [
+            "A photo of a person wearing gloves, mixing hair dye in a bowl in front of a mirror.",
+            "A photo of a person applying dye to their hair, carefully covering all areas, using a brush or hands.",
+            "A photo of a person checking their newly dyed hair in the mirror, possibly rinsing it or wiping away excess dye."
+        ]
+    },
+    {
+        "Action Label": "eating burger",
+        "Scene Description": "human, burger, table, dining area",
+        "Sub-Action Description": [
+            "A photo of a person sitting at a table, holding a burger with both hands, ready to take the first bite.",
+            "A photo of a person mid-bite, with the burger partially eaten, showing enjoyment and satisfaction.",
+            "A photo of a person putting down the remnants of the burger on the plate, wiping their mouth with a napkin."
+        ]
+    },
+    {
+        "Action Label": "feeding birds",
+        "Scene Description": "human, birds, park, birdseed",
+        "Sub-Action Description": [
+            "A photo of a person standing in a park, scattering birdseed from a bag with birds gathering around.",
+            "A photo of birds pecking at the seeds on the ground, with the person observing and continuing to scatter food.",
+            "A photo of the person watching as more birds arrive, enjoying the peaceful interaction with nature."
+        ]
+    },
+    {
+        "Action Label": "giving or receiving award",
+        "Scene Description": "human, award, stage, audience",
+        "Sub-Action Description": [
+            "A photo of a person walking onto a stage, being handed an award by another person while the audience watches.",
+            "A photo of the recipient holding the award, shaking hands with the presenter, expressing gratitude.",
+            "A photo of the recipient raising the award high, smiling broadly towards the audience in celebration."
+        ]
+    },
+    {
+        "Action Label": "hopscotch",
+        "Scene Description": "human, hopscotch grid on ground, chalk",
+        "Sub-Action Description": [
+            "A photo of a person standing at the start of a chalk-drawn hopscotch grid, preparing to hop.",
+            "A photo of a person in mid-hop, balancing on one foot over a numbered square in the hopscotch grid.",
+            "A photo of a person reaching the end of the hopscotch grid, turning around to hop back or retrieve a thrown object."
+        ]
+    },
+    {
+        "Action Label": "jetskiing",
+        "Scene Description": "human, jetski, water, life jacket",
+        "Sub-Action Description": [
+            "A photo of a person putting on a life jacket, preparing to board a jetski on open water.",
+            "A photo of a person accelerating on a jetski, splashing water around as they maneuver.",
+            "A photo of a person turning sharply on the jetski, demonstrating control and speed on the water."
+        ]
+    },
+    {
+        "Action Label": "jumping into pool",
+        "Scene Description": "pool, human",
+        "Sub-Action Description": [
+            "A photo of a person standing at the edge of a pool, preparing to jump in.",
+            "A photo of a person leaping off the edge, mid-air over the pool.",
+            "A photo of a person entering the water, creating a splash as they dive in."
+        ]
+    },
+    {
+        "Action Label": "laughing",
+        "Scene Description": "human, another person or group",
+        "Sub-Action Description": [
+            "A photo of a person beginning to laugh, with their mouth slightly open and eyes starting to crinkle in response to something amusing.",
+            "A photo of a person in full laughter, head tilted back slightly, mouth wide open as they react to the humor.",
+            "A photo of the person gradually stopping their laughter, with a residual smile as they start to relax."
+        ]
+    },
+    {
+        "Action Label": "making snowman",
+        "Scene Description": "snow, human, carrot, coal, sticks, scarf, hat",
+        "Sub-Action Description": [
+            "A photo of a person rolling a large snowball for the base of a snowman on a snowy ground.",
+            "A photo of a person stacking a smaller snowball on top of the base, starting to shape the snowman's midsection.",
+            "A photo of a person decorating the snowman with a carrot for the nose, coal for the eyes, sticks for arms, and adding a scarf and hat."
+        ]
+    },
+    {
+        "Action Label": "massaging back",
+        "Scene Description": "human, another person, massage table, towel",
+        "Sub-Action Description": [
+            "A photo of a person preparing another person for a massage, with the recipient lying face down on a massage table covered with a towel.",
+            "A photo of the masseur applying pressure with their hands to the recipient's back, working on the muscles.",
+            "A photo of the masseur using both hands to perform a sweeping motion across the recipient’s back, concluding the massage session."
+        ]
+    },
+    {
+        "Action Label": "mowing lawn",
+        "Scene Description": "human, lawn mower, grass, yard",
+        "Sub-Action Description": [
+            "A photo of a person standing next to a lawn mower, preparing to start mowing the lawn.",
+            "A photo of a person pushing the lawn mower across the grass, cutting the grass evenly.",
+            "A photo of the freshly mowed lawn, showing neat, trimmed grass lines."
+        ]
+    },
+    {
+        "Action Label": "opening bottle",
+        "Scene Description": "human, bottle, bottle opener, table",
+        "Sub-Action Description": [
+            "A photo of a person placing a bottle on a table and positioning a bottle opener on the bottle's cap.",
+            "A photo of the person applying pressure to the opener, leveraging it to pop the cap off the bottle.",
+            "A photo of the person lifting the opened bottle, with the cap detached and set aside on the table."
+        ]
+    },
+    {
+        "Action Label": "playing accordion",
+        "Scene Description": "human, accordion, chair, music stand",
+        "Sub-Action Description": [
+            "A photo of a person sitting on a chair, adjusting an accordion on their lap, with sheet music on a stand in front.",
+            "A photo of the person pressing keys and pulling the accordion's bellows apart to create music.",
+            "A photo of the person pushing the bellows together, continuing to play, with focus on the sheet music."
+        ]
+    },
+    {
+        "Action Label": "playing badminton",
+        "Scene Description": "human, another person, badminton racket, shuttlecock, badminton court",
+        "Sub-Action Description": [
+            "A photo of two people standing on opposite sides of a badminton court, each holding a racket, ready to start a rally.",
+            "A photo of one person hitting the shuttlecock with their racket, aiming it towards the other side of the court.",
+            "A photo of the other person lunging to return the shuttlecock, demonstrating agility and coordination."
+        ]
+    },
+    {
+        "Action Label": "playing basketball",
+        "Scene Description": "human, basketball, basketball court, hoop",
+        "Sub-Action Description": [
+            "A photo of a person dribbling a basketball on a court, approaching the hoop with focus.",
+            "A photo of the person leaping with the basketball, preparing to shoot toward the hoop.",
+            "A photo of the basketball going through the hoop, with the player watching the successful shot."
+        ]
+    },
+    {
+        "Action Label": "playing didgeridoo",
+        "Scene Description": "human, didgeridoo, outdoor setting",
+        "Sub-Action Description": [
+            "A photo of a person sitting outdoors, holding a didgeridoo and preparing to play.",
+            "A photo of the person blowing into the didgeridoo, cheeks puffed out, producing deep, resonant sounds.",
+            "A photo of the person continuing to play, with visible effort as they maintain breath control."
+        ]
+    },
+    {
+        "Action Label": "playing ice hockey",
+        "Scene Description": "human, ice hockey stick, puck, ice rink, goal net",
+        "Sub-Action Description": [
+            "A photo of a player on an ice rink, holding a hockey stick, preparing to strike a puck.",
+            "A photo of the player in motion, swinging the stick to hit the puck towards the goal net.",
+            "A photo of the player following through after the shot, watching the puck slide across the ice towards the net."
+        ]
+    },
+    {
+        "Action Label": "playing keyboard",
+        "Scene Description": "human, keyboard, music stand, chair",
+        "Sub-Action Description": [
+            "A photo of a person sitting at a chair, positioning their fingers on the keyboard keys, ready to begin playing.",
+            "A photo of the person pressing keys on the keyboard, actively engaged in playing a piece of music with sheet music on the stand.",
+            "A photo of the person reaching the end of the music piece, fingers moving to conclude the final notes."
+        ]
+    },
+    {
+        "Action Label": "playing ukulele",
+        "Scene Description": "human, ukulele, chair, music stand",
+        "Sub-Action Description": [
+            "A photo of a person sitting on a chair, holding a ukulele and positioning their fingers on the fretboard, ready to play.",
+            "A photo of the person strumming the ukulele, fingers actively moving over the strings as they produce music.",
+            "A photo of the person adjusting their hand to play a different chord, continuing the musical performance."
+        ]
+    },
+    {
+        "Action Label": "playing xylophone",
+        "Scene Description": "human, xylophone, mallets, music stand",
+        "Sub-Action Description": [
+            "A photo of a person standing in front of a xylophone with mallets in hand, preparing to strike the bars.",
+            "A photo of the person in action, mallets raised and hitting specific xylophone bars to create a melody.",
+            "A photo of the person moving along the xylophone, playing a sequence of notes, with sheet music visible on the stand."
+        ]
+    },
+    {
+        "Action Label": "presenting weather forecast",
+        "Scene Description": "human, weather map, television studio, screen",
+        "Sub-Action Description": [
+            "A photo of a weather presenter standing in a television studio, pointing to a screen displaying a weather map.",
+            "A photo of the presenter gesturing towards different areas on the map, explaining current weather conditions.",
+            "A photo of the presenter interacting with the screen, highlighting upcoming weather changes or forecasts."
+        ]
+    },
+    {
+        "Action Label": "punching bag",
+        "Scene Description": "human, punching bag, gym, gloves",
+        "Sub-Action Description": [
+            "A photo of a person in a gym, wearing gloves, standing ready in front of a hanging punching bag.",
+            "A photo of the person throwing a punch, making contact with the punching bag, showing force and focus.",
+            "A photo of the person retracting their fist, observing the swinging bag, preparing for another punch."
+        ]
+    },
+    {
+        "Action Label": "pushing cart",
+        "Scene Description": "human, cart, items in cart, flat surface",
+        "Sub-Action Description": [
+            "A photo of a person beginning to push a cart loaded with items, hands on the handle, on a flat surface.",
+            "A photo of the person in motion, pushing the cart forward, with items visible in the cart.",
+            "A photo of the person walking down an aisle, maneuvering the cart through the store."
+        ]
+    },
+    {
+        "Action Label": "reading book",
+        "Scene Description": "human, book, chair, lamp",
+        "Sub-Action Description": [
+            "A photo of a person sitting in a chair, opening a book under the light of a lamp, preparing to read.",
+            "A photo of the person reading intently, eyes moving across the pages, turning a page.",
+            "A photo of the person turning a page while still reading."
+        ]
+    },
+    {
+        "Action Label": "riding unicycle",
+        "Scene Description": "human, unicycle, open area",
+        "Sub-Action Description": [
+            "A photo of a person mounting a unicycle, balancing as they prepare to ride in an open area.",
+            "A photo of the person pedaling the unicycle, maintaining balance with arms extended.",
+            "A photo of the person riding smoothly on the unicycle, maneuvering across the open area."
+        ]
+    },
+    {
+        "Action Label": "shaking head",
+        "Scene Description": "human",
+        "Sub-Action Description": [
+            "A photo of a person beginning to shake their head, turning it slightly to one side.",
+            "A photo of the person mid-motion, head turned fully to one side as they shake it.",
+            "A photo of the person completing the shake, bringing their head back to a neutral position."
+        ]
+    },
+    {
+        "Action Label": "sharpening pencil",
+        "Scene Description": "human, pencil, pencil sharpener, shavings",
+        "Sub-Action Description": [
+            "A photo of a person inserting a pencil into a sharpener, preparing to turn it.",
+            "A photo of the person actively twisting the pencil in the sharpener, with shavings accumulating.",
+            "A photo of the person removing the sharpened pencil, inspecting the point to ensure it's ready for use."
+        ]
+    },
+    {
+        "Action Label": "shaving head",
+        "Scene Description": "human, razor, shaving cream, mirror",
+        "Sub-Action Description": [
+            "A photo of a person applying shaving cream to their head, preparing for a shave in front of a mirror.",
+            "A photo of the person using a razor to shave their head, carefully removing hair.",
+            "A photo of the person wiping their newly shaved head with a towel, inspecting their reflection in the mirror."
+        ]
+    },
+    {
+        "Action Label": "shot put",
+        "Scene Description": "human, shot put, field, athletic gear",
+        "Sub-Action Description": [
+            "A photo of an athlete in athletic gear, holding a shot put at their neck, standing in a throwing circle on a field.",
+            "A photo of the athlete rotating their body, using momentum to prepare for the throw.",
+            "A photo of the athlete at the moment of releasing the shot put, arm extended, as the shot flies through the air."
+        ]
+    },
+    {
+        "Action Label": "shuffling cards",
+        "Scene Description": "human, deck of cards, table",
+        "Sub-Action Description": [
+            "A photo of a person sitting at a table, holding a deck of cards, preparing to shuffle them.",
+            "A photo of the person in the act of shuffling, with cards partially interlaced and hands in motion.",
+            "A photo of the person riffling the two halves together to complete the shuffle."
+        ]
+    },
+    {
+        "Action Label": "slacklining",
+        "Scene Description": "human, slackline, trees, outdoor setting",
+        "Sub-Action Description": [
+            "A photo of a person stepping onto a slackline tied between two trees in an outdoor setting, beginning to balance.",
+            "A photo of the person balancing mid-way on the slackline, arms outstretched for stability.",
+            "A photo of the person reaching the end of the slackline, stepping off onto the ground, completing the walk."
+        ]
+    },
+    {
+        "Action Label": "sled dog racing",
+        "Scene Description": "human, sled, team of dogs, snowy landscape",
+        "Sub-Action Description": [
+            "A photo of a person standing on a sled, preparing the team of dogs harnessed in front, ready to start the race.",
+            "A photo of the sled in motion, dogs pulling energetically, with the driver guiding the sled through the snowy landscape.",
+            "A photo of the person and sled crossing the finish line, with the dogs still in action, completing the race."
+        ]
+    },
+    {
+        "Action Label": "snowboarding",
+        "Scene Description": "human, snowboard, snow-covered slope, ski lift",
+        "Sub-Action Description": [
+            "A photo of a person strapping on a snowboard at the top of a snow-covered slope, ready to descend.",
+            "A photo of the person snowboarding down the slope, carving through the snow with controlled movements.",
+            "A photo of the person performing a jump on the snowboard, airborne with the slope beneath them."
+        ]
+    },
+    {
+        "Action Label": "somersaulting",
+        "Scene Description": "human, open area, soft mat",
+        "Sub-Action Description": [
+            "A photo of a person crouching low on a soft mat in an open area, preparing to perform a somersault.",
+            "A photo of the person tucking their head and rolling forward into a somersault, knees pulled to chest.",
+            "A photo of the person completing the somersault, standing up straight after the roll, on the mat."
+        ]
+    },
+    {
+        "Action Label": "squat",
+        "Scene Description": "human, gym, barbell, squat rack",
+        "Sub-Action Description": [
+            "A photo of a person standing in a squat rack at a gym, positioning a barbell on their shoulders, preparing to squat.",
+            "A photo of the person descending into the squat, knees bent and hips back, maintaining a straight back.",
+            "A photo of the person rising back up to a standing position, completing the squat, with the barbell still on their shoulders."
+        ]
+    },
+    {
+        "Action Label": "surfing crowd",
+        "Scene Description": "human, crowd, open event space",
+        "Sub-Action Description": [
+            "A photo of a person being lifted by the crowd, poised to begin crowd surfing.",
+            "A photo of the person horizontally positioned, buoyed by numerous hands as they glide over the crowd.",
+            "A photo of the person smoothly transitioning across the crowd, supported and moved by the collective hands."
+        ]
+    },
+    {
+        "Action Label": "trapezing",
+        "Scene Description": "human, trapeze bar, safety net, circus tent",
+        "Sub-Action Description": [
+            "A photo of a trapeze artist hanging from a trapeze bar, ready to perform a stunt, with a safety net below in a circus tent.",
+            "A photo of the artist swinging high on the trapeze bar, preparing to release and catch another bar or partner.",
+            "A photo of the artist successfully catching another trapeze bar or a partner’s hands, mid-air above the safety net."
+        ]
+    },
+    {
+        "Action Label": "using computer",
+        "Scene Description": "human, computer, desk, chair",
+        "Sub-Action Description": [
+            "A photo of a person sitting at a desk on a chair, turning on a computer, preparing to use it.",
+            "A photo of the person typing on the keyboard and looking at the computer screen, interacting with software or browsing the web.",
+            "A photo of the person leaning back slightly in the chair, reading the screen content or thinking about the task at hand."
+        ]
+    },
+    {
+        "Action Label": "washing dishes",
+        "Scene Description": "human, sink, dishes, soap, sponge",
+        "Sub-Action Description": [
+            "A photo of a person filling a sink with water and soap, preparing to wash a stack of dirty dishes.",
+            "A photo of the person scrubbing a dish with a sponge, with soap suds visible.",
+            "A photo of the person rinsing a cleaned dish under running water, with other clean dishes stacked aside."
+        ]
+    },
+    {
+        "Action Label": "washing hands",
+        "Scene Description": "human, sink, soap, faucet, towel",
+        "Sub-Action Description": [
+            "A photo of a person turning on a faucet and wetting their hands under running water at a sink.",
+            "A photo of the person lathering soap on their hands, rubbing them together to clean thoroughly.",
+            "A photo of the person rinsing the soap off their hands under the faucet, preparing to dry them with a towel."
+        ]
+    },
+    {
+        "Action Label": "water skiing",
+        "Scene Description": "human, water skis, boat, lake",
+        "Sub-Action Description": [
+            "A photo of a person in a life jacket, attaching water skis while floating in a lake, with a boat nearby ready to pull.",
+            "A photo of the person being pulled by the boat, rising up on the skis, gaining balance and speed over the water.",
+            "A photo of the person skiing smoothly, skimming across the lake surface, with the boat visible ahead."
+        ]
+    },
+    {
+        "Action Label": "waxing legs",
+        "Scene Description": "human, wax strips, towel, soothing lotion",
+        "Sub-Action Description": [
+            "A photo of a person sitting with one leg extended, applying a wax strip to their leg.",
+            "A photo of the person briskly pulling off the wax strip from their leg, removing hair.",
+            "A photo of the person applying soothing lotion to the waxed area, smoothing it over the skin."
+        ]
+    },
+    {
+        "Action Label": "weaving basket",
+        "Scene Description": "human, strips of material (e.g. wicker, bamboo), unfinished basket, work table",
+        "Sub-Action Description": [
+            "A photo of a person sitting at a work table, starting to weave by interlacing strips of material to form the base of a basket.",
+            "A photo of the person adding more strips, intricately weaving them through the existing structure to build up the sides.",
+            "A photo of the person finishing the top edge of the basket, trimming excess material, and inspecting the completed basket."
+        ]
+    }
+]

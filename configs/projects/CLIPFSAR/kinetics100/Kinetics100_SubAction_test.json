@@ -1,0 +1,218 @@
+[
+    {
+        "Action Label": "blasting sand",
+        "Scene Description": "human, sandblaster, protective gear, surface being blasted",
+        "Sub-Action Description": [
+            "A photo of a person filling a sandblasting machine with sand in a workshop.",
+            "A photo of the person wearing protective gear and aiming the sandblaster at a metal surface.",
+            "A photo of sand particles blasting onto the surface as the person operates the machine."
+        ]
+    },
+    {
+        "Action Label": "busking",
+        "Scene Description": "human, musical instrument (e.g. guitar), open case for money, public street",
+        "Sub-Action Description": [
+            "A photo of a person strumming a guitar and singing on a busy street.",
+            "A photo of the person passionately performing as people gather to listen.",
+            "A photo of the person interacting with the audience while continuing to play music."
+        ]
+    },
+    {
+        "Action Label": "cutting watermelon",
+        "Scene Description": "human, watermelon, knife, cutting board, kitchen",
+        "Sub-Action Description": [
+            "A photo of a person placing a whole watermelon on a cutting board, preparing to cut.",
+            "A photo of the person slicing through the watermelon with a knife.",
+            "A photo of the person cutting the watermelon into smaller pieces."
+        ]
+    },
+    {
+        "Action Label": "dancing ballet",
+        "Scene Description": "human, ballet shoes, dance studio, mirror",
+        "Sub-Action Description": [
+            "A photo of a person standing in a poised position, ready to begin dancing ballet.",
+            "A photo of the person gracefully moving across the stage, arms and legs extended.",
+            "A photo of the person completing a fluid ballet movement, maintaining elegance and balance."
+        ]
+    },
+    {
+        "Action Label": "dancing Charleston",
+        "Scene Description": "human, dance partner, dance floor, 1920s-style attire",
+        "Sub-Action Description": [
+            "A photo of a person standing with feet apart, ready to begin dancing the Charleston.",
+            "A photo of the person kicking one leg forward while swinging their arms in rhythm.",
+            "A photo of the person alternating kicks and moving energetically, embodying the lively Charleston style."
+        ]
+    },
+    {
+        "Action Label": "dancing Macarena",
+        "Scene Description": "human, group of people, dance floor, festive setting",
+        "Sub-Action Description": [
+            "A photo of a person standing with arms extended forward, ready to begin dancing the Macarena.",
+            "A photo of the person crossing their arms over their chest, following the Macarena steps.",
+            "A photo of the person turning their hips and clapping above their head to complete the Macarena move."
+        ]
+    },
+    {
+        "Action Label": "diving cliff",
+        "Scene Description": "human, cliff, water below, open sky",
+        "Sub-Action Description": [
+            "A photo of a person standing at the edge of a cliff, preparing to dive.",
+            "A photo of the person jumping off the cliff, arms spread wide as they descend.",
+            "A photo of the person surfacing in the water after the dive, ripples spreading around them."
+        ]
+    },
+    {
+        "Action Label": "filling eyebrows",
+        "Scene Description": "human, eyebrow pencil, mirror, makeup brush",
+        "Sub-Action Description": [
+            "A photo of a person holding an eyebrow pencil, preparing to fill in their eyebrows.",
+            "A photo of the person carefully applying the pencil to their eyebrows.",
+            "A photo of the person checking their eyebrows, making sure they look even and defined."
+        ]
+    },
+    {
+        "Action Label": "folding paper",
+        "Scene Description": "human, sheet of paper, flat surface, ruler",
+        "Sub-Action Description": [
+            "A photo of a person holding a square piece of paper, preparing to fold it.",
+            "A photo of the person making a precise crease in the paper, focusing on the fold.",
+            "A photo of the person finishing the fold, showing a neatly folded paper shape."
+        ]
+    },
+    {
+        "Action Label": "hula hooping",
+        "Scene Description": "human, hula hoop, open area",
+        "Sub-Action Description": [
+            "A photo of a person standing in a park, holding a hula hoop around their waist.",
+            "A photo of the person spinning the hula hoop, getting ready to start.",
+            "A photo of the person successfully hula hooping, with the hoop spinning around their waist."
+        ]
+    },
+    {
+        "Action Label": "hurling (sport)",
+        "Scene Description": "human, hurling stick (hurley), sliotar (ball), field, goal posts",
+        "Sub-Action Description": [
+            "A photo of a player standing on a field, holding a hurling stick and a sliotar.",
+            "A photo of the player running across the field with the sliotar in hand.",
+            "A photo of the player striking the ball with the hurling stick, sending it toward the goal."
+        ]
+    },
+    {
+        "Action Label": "ice skating",
+        "Scene Description": "human, ice skates, ice rink, railing",
+        "Sub-Action Description": [
+            "A photo of a person standing on the ice, lacing up their skates and getting ready.",
+            "A photo of the person gliding smoothly across the ice, arms extended for balance.",
+            "A photo of the person continuing to glide effortlessly along the rink."
+        ]
+    },
+    {
+        "Action Label": "paragliding",
+        "Scene Description": "human, paraglider, harness, open sky, mountainous terrain",
+        "Sub-Action Description": [
+            "A photo of a person running off the edge of a hill, ready to paraglide.",
+            "A photo of the person in mid-air as the parachute opens above them.",
+            "A photo of the person gliding smoothly through the sky, enjoying the scenery."
+        ]
+    },
+    {
+        "Action Label": "playing drums",
+        "Scene Description": "human, drum set, drumsticks, stage",
+        "Sub-Action Description": [
+            "A photo of a person sitting at a drum kit, preparing to play.",
+            "A photo of the person hitting the drums with drumsticks, creating rhythm.",
+            "A photo of the person playing various drums in a lively performance."
+        ]
+    },
+    {
+        "Action Label": "playing Monopoly",
+        "Scene Description": "human, Monopoly board, dice, game tokens, play money",
+        "Sub-Action Description": [
+            "A photo of a group of friends gathered around a table with a Monopoly game board set up.",
+            "A photo of one person rolling the dice while others watch attentively.",
+            "A photo of a player moving their game piece on the board, making a decision."
+        ]
+    },
+    {
+        "Action Label": "playing trumpet",
+        "Scene Description": "human, trumpet, music stand, sheet music",
+        "Sub-Action Description": [
+            "A photo of a person holding a trumpet, preparing to play.",
+            "A photo of the person pressing the valves with their fingers, getting ready to sound the trumpet.",
+            "A photo of the person playing the trumpet."
+        ]
+    },
+    {
+        "Action Label": "pushing car",
+        "Scene Description": "human, stalled car, open road",
+        "Sub-Action Description": [
+            "A photo of a person standing behind a car or toy car, preparing to push it.",
+            "A photo of the person pushing the car or toy car.",
+            "A photo of the person pushing the car or toy car to move a short distance."
+        ]
+    },
+    {
+        "Action Label": "riding elephant",
+        "Scene Description": "human, elephant, outdoor setting, saddle",
+        "Sub-Action Description": [
+            "A photo of a person sitting on the back of an elephant, holding onto the harness.",
+            "A photo of the elephant walking through a grassy area with the person on its back.",
+            "A photo of the person adjusting their position while riding the elephant."
+        ]
+    },
+    {
+        "Action Label": "shearing sheep",
+        "Scene Description": "human, sheep, shearing tools, barn",
+        "Sub-Action Description": [
+            "A photo of a person holding a sheep steady, preparing to shear its wool.",
+            "A photo of the person gently removing thick wool from the sheep's back with shears.",
+            "A photo of the sheep partially sheared, with patches of wool still remaining."
+        ]
+    },
+    {
+        "Action Label": "side kick",
+        "Scene Description": "human, open area, training mat",
+        "Sub-Action Description": [
+            "A photo of a person wearing a taekwondo uniform, standing with their body slightly turned, preparing for a side kick.",
+            "A photo of the person lifting their leg to the side, aiming at a target.",
+            "A photo of the person fully extending their leg, performing the side kick."
+        ]
+    },
+    {
+        "Action Label": "stretching arm",
+        "Scene Description": "human, open space, comfortable clothing",
+        "Sub-Action Description": [
+            "A photo of a person, either standing or lying down, preparing to stretch their arm.",
+            "A photo of the person extending their arm fully, reaching outward or upward.",
+            "A photo of the person holding the stretch, with the arm fully extended."
+        ]
+    },
+    {
+        "Action Label": "tap dancing",
+        "Scene Description": "human, tap shoes, dance floor, mirror",
+        "Sub-Action Description": [
+            "A photo of a person standing on a wooden floor, wearing tap shoes and preparing to dance.",
+            "A photo of the person tapping their feet rhythmically on the floor.",
+            "A photo of the person performing quick, precise footwork, continuing the tap dance routine."
+        ]
+    },
+    {
+        "Action Label": "throwing axe",
+        "Scene Description": "human, axe, target board, outdoor setting",
+        "Sub-Action Description": [
+            "A photo of a person standing with an axe in hand, preparing to throw it.",
+            "A photo of the axe mid-air, rotating as it flies toward the target.",
+            "A photo of the axe hitting the target, embedded firmly in the center."
+        ]
+    },
+    {
+        "Action Label": "unboxing",
+        "Scene Description": "human, box, table, packaging materials",
+        "Sub-Action Description": [
+            "A photo of a person holding a sealed box, ready to open it.",
+            "A photo of the person opening the box, lifting the lid or flaps.",
+            "A photo of the person revealing the contents inside the box."
+        ]
+    }
+]

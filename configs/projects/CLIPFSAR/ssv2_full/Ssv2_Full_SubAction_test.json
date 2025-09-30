@@ -1,0 +1,218 @@
+[
+    {
+        "Action Label": "Approaching [something] with your camera",
+        "Scene Description": "[something] (object or subject), camera, background",
+        "Sub-Action Description": [
+            "Stage 1: The camera is pointed towards [something] from a distance, showing the subject in the frame.",
+            "Stage 2: The camera slowly moves closer to [something], maintaining focus on the subject.",
+            "Stage 3: The camera reaches a close-up view of [something]."
+        ]
+    },
+    {
+        "Action Label": "Digging [something] out of [something]",
+        "Scene Description": "[something] (object being dug), [something] (container or surface), human, tools (e.g. shovel hands)",
+        "Sub-Action Description": [
+            "Stage 1: A person is positioned near [something], holding a tool like a shovel, ready to dig.",
+            "Stage 2: The person begins digging into [something], using the tool or hands to break through the surface.",
+            "Stage 3: The person successfully removes [something] from [something], pulling it out and holding it."
+        ]
+    },
+    {
+        "Action Label": "Dropping [something] next to [something]",
+        "Scene Description": "[something] (object being dropped), [something] (object next to it), human",
+        "Sub-Action Description": [
+            "Stage 1: A person holds [something] in their hand, standing near [something].",
+            "Stage 2: The person releases [something], letting it fall towards the surface next to [something].",
+            "Stage 3: [Something] lands next to [something], coming to rest beside it."
+        ]
+    },
+    {
+        "Action Label": "Dropping [something] onto [something]",
+        "Scene Description": "[something] (object being dropped), [something] (surface or object being dropped onto), human",
+        "Sub-Action Description": [
+            "Stage 1: A person holds [something] above [something], preparing to drop it.",
+            "Stage 2: The person releases [something], letting it fall towards [something].",
+            "Stage 3: [Something] lands on [something], coming to rest on top."
+        ]
+    },
+    {
+        "Action Label": "Failing to put [something] into [something] because [something] does not fit",
+        "Scene Description": "[something] (object being placed), [something] (container or space), human",
+        "Sub-Action Description": [
+            "Stage 1: A person attempts to insert [something] into [something], positioning it near the opening.",
+            "Stage 2: The person struggles as [something] doesn't fit into [something], trying to adjust the angle or force.",
+            "Stage 3: The person stops, realizing that [something] cannot fit into [something], and removes it."
+        ]
+    },
+    {
+        "Action Label": "Lifting up one end of [something] without letting it drop down",
+        "Scene Description": "[something] (object being lifted), human, surface",
+        "Sub-Action Description": [
+            "Stage 1: A person bends down to lift one end of [something] from the surface, holding it firmly.",
+            "Stage 2: The person lifts one end of [something] up while keeping the other end stable on the surface.",
+            "Stage 3: The person continues holding the lifted end, ensuring that the other end does not drop or move."
+        ]
+    },
+    {
+        "Action Label": "Picking [something] up",
+        "Scene Description": "[something] (object being picked up), human, surface",
+        "Sub-Action Description": [
+            "Stage 1: A person reaches down towards [something] placed on a surface.",
+            "Stage 2: The person grips [something] with their hands.",
+            "Stage 3: The person lifts [something] off the surface, holding it in their hands."
+        ]
+    },
+    {
+        "Action Label": "Poking a stack of [something] without the stack collapsing",
+        "Scene Description": "stack of [something], human, surface",
+        "Sub-Action Description": [
+            "Stage 1: A person stands near a stack of [something] on a flat surface.",
+            "Stage 2: The person extends their hand towards the stack, preparing to poke it.",
+            "Stage 3: The person gently pokes the stack, ensuring it remains stable and does not collapse."
+        ]
+    },
+    {
+        "Action Label": "Pouring [something] out of [something]",
+        "Scene Description": "[something], container, human",
+        "Sub-Action Description": [
+            "Stage 1: A person holds a container filled with [something], positioned above another container or surface.",
+            "Stage 2: The person tilts the container, beginning to pour [something] out.",
+            "Stage 3: [Something] flows out of the container and into the destination container or surface."
+        ]
+    },
+    {
+        "Action Label": "Pretending to open [something] without actually opening it",
+        "Scene Description": "[something], human",
+        "Sub-Action Description": [
+            "Stage 1: A person holds [something] in their hands, positioned as if preparing to open it.",
+            "Stage 2: The person mimics the motion of opening [something], but the object remains closed.",
+            "Stage 3: The person continues to act as if they are opening [something], but no actual change occurs to the object."
+        ]
+    },
+    {
+        "Action Label": "Pretending to put [something] behind [something]",
+        "Scene Description": "[something], [another object], human, indoor or outdoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A person holds [something] in their hand, positioned near [another object] as if preparing to place it behind.",
+            "Stage 2: The person moves [something] toward the back of [another object], mimicking the action of placing it behind without releasing it.",
+            "Stage 3: The person keeps holding [something] after pretending to place it behind [another object], with [something] still visible."
+        ]
+    },
+    {
+        "Action Label": "Pretending to put [something] into [something]",
+        "Scene Description": "[something], container or other object, human, indoor or outdoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A person holds [something] near the opening of [another object], as if preparing to place it inside.",
+            "Stage 2: The person moves [something] towards the opening, mimicking the action of putting it in without actually releasing it.",
+            "Stage 3: The person keeps holding [something] after pretending to place it into [another object], with [something] still outside the container."
+        ]
+    },
+    {
+        "Action Label": "Pretending to put [something] underneath [something]",
+        "Scene Description": "[something], [another object], human, indoor or outdoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A person holds [something] above the base of [another object], appearing ready to place it underneath.",
+            "Stage 2: The person moves [something] close to the underside of [another object], simulating the placement without actually letting go.",
+            "Stage 3: The person pulls [something] back, still holding it, with [another object] untouched and nothing placed underneath."
+        ]
+    },
+    {
+        "Action Label": "Pretending to sprinkle air onto [something]",
+        "Scene Description": "[something], human, indoor or outdoor setting",
+        "Sub-Action Description": [
+            "Stage 1: A person holds their hand above [something], positioning it as if they are about to sprinkle air.",
+            "Stage 2: The person moves their hand over [something], mimicking the motion of sprinkling air without actually releasing any substance.",
+            "Stage 3: The person stops, pulling their hand away from [something], having only pretended to sprinkle air."
+        ]
+    },
+    {
+        "Action Label": "Pulling [something] from left to right",
+        "Scene Description": "[something], human, flat surface",
+        "Sub-Action Description": [
+            "Stage 1: A person grips [something] with both hands, preparing to pull it.",
+            "Stage 2: The person begins pulling [something] from the left side to the right, with noticeable movement.",
+            "Stage 3: The person finishes pulling [something] to the right side, stopping once it reaches the desired position."
+        ]
+    },
+    {
+        "Action Label": "Pulling [something] out of [something]",
+        "Scene Description": "[something], [something], human",
+        "Sub-Action Description": [
+            "Stage 1: A person grabs [something] and begins pulling it towards them from [something].",
+            "Stage 2: The person continues pulling [something] out of [something], with visible movement.",
+            "Stage 3: The person fully removes [something] from [something], holding it away from the original position."
+        ]
+    },
+    {
+        "Action Label": "Pushing [something] from right to left",
+        "Scene Description": "[something], human",
+        "Sub-Action Description": [
+            "Stage 1: A person places their hands on [something] positioned on the right side.",
+            "Stage 2: The person applies force, starting to push [something] towards the left.",
+            "Stage 3: The person continues pushing, moving [something] fully to the left."
+        ]
+    },
+    {
+        "Action Label": "Removing [something], revealing [something] behind",
+        "Scene Description": "[something], [something], human",
+        "Sub-Action Description": [
+            "Stage 1: A person grabs [something] and prepares to move it away from its position.",
+            "Stage 2: The person begins to lift or slide [something] off, revealing [something] behind it.",
+            "Stage 3: The person fully removes [something], exposing [something] behind it."
+        ]
+    },
+    {
+        "Action Label": "Showing [something] next to [something]",
+        "Scene Description": "[something], [something], human",
+        "Sub-Action Description": [
+            "Stage 1: A person holds [something] in their hand, positioning it next to [something] on a surface.",
+            "Stage 2: The person adjusts [something] slightly, ensuring both objects are clearly visible side by side.",
+            "Stage 3: The person places [something] securely next to [something]."
+        ]
+    },
+    {
+        "Action Label": "Showing that [something] is empty",
+        "Scene Description": "[something], human",
+        "Sub-Action Description": [
+            "Stage 1: A person holds [something] in their hand or places it on a surface, looking at it.",
+            "Stage 2: The person tilts or shakes [something], checking for any contents inside.",
+            "Stage 3: The person holds [something] open or visibly shows that it has no contents, demonstrating it is empty."
+        ]
+    },
+    {
+        "Action Label": "Spilling [something] behind [something]",
+        "Scene Description": "[something] (substance being spilled), [something] (object in front), human, surface",
+        "Sub-Action Description": [
+            "Stage 1: A person holds a container with [something], positioned near the edge of [another object].",
+            "Stage 2: The person tilts the container, causing [something] to begin spilling out behind [another object].",
+            "Stage 3: [Something] is now spilled behind [another object], forming a visible mess on the surface."
+        ]
+    },
+    {
+        "Action Label": "Taking [something] out of [something]",
+        "Scene Description": "[something] (object being taken out), [something] (container), human, surface",
+        "Sub-Action Description": [
+            "Stage 1: A person reaches towards [something] placed inside [something] (container).",
+            "Stage 2: The person begins to pull [something] out of [something], starting to lift it out.",
+            "Stage 3: The person fully removes [something] from [something], holding it in their hands."
+        ]
+    },
+    {
+        "Action Label": "Throwing [something] in the air and letting it fall",
+        "Scene Description": "[something] (object being thrown), human, surface (floor or ground), open space",
+        "Sub-Action Description": [
+            "Stage 1: A person holds [something] in their hand, preparing to throw it into the air.",
+            "Stage 2: The person throws [something] upwards, releasing it from their hand.",
+            "Stage 3: [Something] reaches its peak and begins to fall back down towards the ground."
+        ]
+    },
+    {
+        "Action Label": "Tipping [something] over",
+        "Scene Description": "[something] (object being tipped), human, surface (table floor or counter)",
+        "Sub-Action Description": [
+            "Stage 1: A person grips [something] from the side, preparing to tip it over.",
+            "Stage 2: The person tilts [something] gradually, shifting its balance.",
+            "Stage 3: [Something] falls over completely onto the surface, often spilling or shifting its contents."
+        ]
+    }
+]

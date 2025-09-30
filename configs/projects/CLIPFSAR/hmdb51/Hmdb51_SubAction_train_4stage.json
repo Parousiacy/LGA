@@ -1,0 +1,312 @@
+[
+    {
+        "Action Label": "brush hair",
+        "Scene Description": "human, hairbrush, mirror, bathroom or bedroom",
+        "Sub-Action Description": [
+            "A person picks up a hairbrush from a table or counter.",
+            "A person raises the brush towards their head, positioning it near their hair.",
+            "A person moves the brush through their hair, pulling it downwards in a smooth motion.",
+            "A person repeats the brushing motion, working through different sections of hair."
+          ]
+    },
+    {
+        "Action Label": "catch",
+        "Scene Description": "human, outdoor setting, ball or flying object (like a basketball baseball football or frisbee), casual attire, possibly with a field or court in the background",
+        "Sub-Action Description": [
+            "A person focuses on an incoming object moving towards them.",
+            "A person extends their arms and positions their hands to intercept the object.",
+            "A person makes contact with the object, gripping it with their hands.",
+            "A person secures the object by closing their fingers around it, stabilizing the catch."
+        ]
+    },
+    {
+        "Action Label": "chew",
+        "Scene Description": "human, food, dining table, plate",
+        "Sub-Action Description": [
+            "A person places a piece of food into their mouth.",
+            "A person closes their mouth and moves their jaw to begin chewing.",
+            "A person continues moving their jaw, breaking down the food into smaller pieces.",
+            "A person prepares to swallow by positioning the chewed food towards the back of their mouth."
+          ]
+    },
+    {
+        "Action Label": "clap",
+        "Scene Description": "human, audience, open space, event",
+        "Sub-Action Description": [
+            "A person raises both hands slightly apart in front of their chest.",
+            "A person moves their hands toward each other with increasing speed.",
+            "A person’s palms make contact, producing a clapping sound.",
+            "A person separates their hands and prepares to repeat the motion."
+          ]
+    },
+    {
+        "Action Label": "climb",
+        "Scene Description": "human, outdoor setting, mountain or climbing wall, climbing gear (like harness and ropes), natural scenery or urban environment",
+        "Sub-Action Description": [
+            "A person reaches forward with their hands to grip a higher surface or hold.",
+            "A person pulls their body upward while positioning their feet for support.",
+            "A person shifts their weight and adjusts their hands and feet to continue ascending.",
+            "A person repeats the movement to reach a higher position on the structure."
+          ]
+    },
+    {
+        "Action Label": "climb stairs",
+        "Scene Description": "human, staircase, indoor setting, railing",
+        "Sub-Action Description": [
+            "A person approaches the base of a staircase and prepares to step up.",
+            "A person lifts one foot and places it on the first step while shifting their weight forward.",
+            "A person pushes off with their back foot and moves it onto the next step.",
+            "A person repeats the stepping motion to continue ascending the staircase."
+          ]
+    },
+    {
+        "Action Label": "diving",
+        "Scene Description": "human, water, swimming pool, goggles",
+        "Sub-Action Description": [
+            "A person stands at the edge of a platform or board, positioning their body for a dive.",
+            "A person bends their knees and extends their arms, preparing to push off.",
+            "A person leaps forward, fully extending their body in mid-air above the water.",
+            "A person enters the water head-first, creating a splash as they dive in."
+          ]
+    },
+    {
+        "Action Label": "draw sword",
+        "Scene Description": "human, sword, outdoor setting, armor",
+        "Sub-Action Description": [
+            "A person grips the hilt of a sword while the blade remains in its sheath.",
+            "A person begins to pull the sword from the sheath, angling it outward.",
+            "A person fully unsheathes the sword, holding it firmly in front or to the side.",
+            "A person assumes a combat stance, preparing for further action."
+          ]
+    },
+    {
+        "Action Label": "dribble",
+        "Scene Description": "human, basketball, court, hoop",
+        "Sub-Action Description": [
+            "A person holds a ball in one hand while standing or moving forward.",
+            "A person pushes the ball downward, making it bounce off the ground.",
+            "A person catches the ball with their hand as it rebounds from the ground.",
+            "A person repeats the motion, maintaining control of the ball while moving."
+          ]
+    },
+    {
+        "Action Label": "drink",
+        "Scene Description": "human, beverage, cup, indoor setting",
+        "Sub-Action Description": [
+            "A person picks up a glass, bottle, or cup from a surface or holds it in their hand.",
+            "A person tilts the container toward their mouth, preparing to take a sip.",
+            "A person opens their lips and allows the liquid to flow into their mouth.",
+            "A person lowers the container and swallows the liquid."
+          ]
+    },
+    {
+        "Action Label": "fall floor",
+        "Scene Description": "human, indoor space, floor, possible obstacles",
+        "Sub-Action Description": [
+            "A person begins to lose balance, shifting their body uncontrollably.",
+            "A person tilts forward or backward, with arms extending to regain stability.",
+            "A person makes contact with the floor, landing on their hands, knees, or back.",
+            "A person stabilizes their position on the ground, preparing to get up or remain still."
+          ]
+    },
+    {
+        "Action Label": "flicflac",
+        "Scene Description": "human, gymnasium, mat, athletic wear",
+        "Sub-Action Description": [
+            "A person bends their knees and swings their arms back, preparing for the jump.",
+            "A person pushes off the ground, arching their back while their hands reach toward the floor behind them.",
+            "A person lands on their hands, with their legs extending overhead in an inverted position.",
+            "A person pushes off with their hands, landing back on their feet in an upright stance."
+          ]
+    },
+    {
+        "Action Label": "handstand",
+        "Scene Description": "human, gymnasium, mat, athletic wear",
+        "Sub-Action Description": [
+            "A person bends forward and places their hands firmly on the ground.",
+            "A person kicks their legs upward while shifting their weight onto their hands.",
+            "A person fully extends their legs and aligns their body vertically, maintaining balance on their hands.",
+            "A person controls their descent, bringing their legs back down to the ground."
+          ]
+    },
+    {
+        "Action Label": "hug",
+        "Scene Description": "two humans, outdoor setting, park, trees",
+        "Sub-Action Description": [
+            "A person moves closer to another individual, opening their arms.",
+            "A person wraps their arms around the other individual’s back or shoulders.",
+            "A person holds the embrace, pressing their bodies together.",
+            "A person releases their arms and steps back from the embrace."
+          ]
+    },
+    {
+        "Action Label": "jump",
+        "Scene Description": "human, outdoor setting, grass, sunlight",
+        "Sub-Action Description": [
+            "A person bends their knees and positions their arms for momentum.",
+            "A person pushes off the ground, extending their legs and swinging their arms upward.",
+            "A person reaches the highest point of the jump with their body fully extended.",
+            "A person descends and lands back on the ground, bending their knees to absorb impact."
+          ]
+    },
+    {
+        "Action Label": "kiss",
+        "Scene Description": "two humans, outdoor setting, park, trees",
+        "Sub-Action Description": [
+            "A person moves closer to another individual, tilting their head slightly.",
+            "A person leans in further, positioning their lips near the other person's face.",
+            "A person makes contact with the other person’s lips, cheek, or forehead.",
+            "A person pulls away slightly, returning to a neutral position."
+          ]
+    },
+    {
+        "Action Label": "pullup",
+        "Scene Description": "human, gym, pull-up bar, athletic wear",
+        "Sub-Action Description": [
+            "A person grips a pull-up bar with both hands while hanging with extended arms.",
+            "A person engages their upper body muscles and begins pulling themselves upward.",
+            "A person lifts their chin above the bar, reaching the highest position of the pull-up.",
+            "A person lowers themselves back down in a controlled motion to the starting position."
+          ]
+    },
+    {
+        "Action Label": "punch",
+        "Scene Description": "human, boxing ring, gloves, opponent",
+        "Sub-Action Description": [
+            "A person positions their body with their fists raised in a guard stance.",
+            "A person extends one arm forward, aiming at a target.",
+            "A person makes contact with the target, fully extending their arm.",
+            "A person retracts their arm back to the original position, resetting their stance."
+          ]
+    },
+    {
+        "Action Label": "push",
+        "Scene Description": "human, object, outdoor setting, grass or pavement",
+        "Sub-Action Description": [
+            "A person places their hands on an object or another person.",
+            "A person shifts their weight forward and begins applying force.",
+            "A person extends their arms, pushing the object or individual away.",
+            "A person completes the motion and returns to a neutral stance."
+          ]
+    },
+    {
+        "Action Label": "ride bike",
+        "Scene Description": "human, bicycle, outdoor setting, road or path",
+        "Sub-Action Description": [
+            "A person sits on the bicycle seat and places their feet on the pedals.",
+            "A person grips the handlebars and pushes off the ground to start moving.",
+            "A person pedals continuously while maintaining balance and steering the bicycle.",
+            "A person slows down and places their foot on the ground to stop."
+          ]
+    },
+    {
+        "Action Label": "ride horse",
+        "Scene Description": "human, horse, outdoor setting, field or arena",
+        "Sub-Action Description": [
+            "A person mounts the horse, placing their feet in the stirrups and gripping the reins.",
+            "A person adjusts their posture and gives a cue to start moving.",
+            "A person guides the horse by pulling the reins and adjusting their body position.",
+            "A person slows the horse down and prepares to dismount."
+          ]
+    },
+    {
+        "Action Label": "shake hands",
+        "Scene Description": "two humans, indoor setting, office or meeting room",
+        "Sub-Action Description": [
+            "A person extends their hand towards another individual.",
+            "The other person reaches out and grips the extended hand.",
+            "Both individuals move their hands up and down in a shaking motion.",
+            "Both individuals release their grip and withdraw their hands."
+          ]
+    },
+    {
+        "Action Label": "shoot bow",
+        "Scene Description": "human, archery range, bow and arrow, target",
+        "Sub-Action Description": [
+            "A person grips the bow with one hand and places an arrow on the bowstring.",
+            "A person pulls back the bowstring while aligning their aim with the target.",
+            "A person releases the bowstring, propelling the arrow forward.",
+            "A person lowers the bow and observes the arrow's trajectory toward the target."
+          ]
+    },
+    {
+        "Action Label": "situp",
+        "Scene Description": "human, gym, exercise mat, fitness attire",
+        "Sub-Action Description": [
+            "A person lies on their back with knees bent and hands placed behind the head or crossed over the chest.",
+            "A person engages their core muscles and lifts their upper body off the ground.",
+            "A person reaches the top position with their chest close to their knees.",
+            "A person lowers their upper body back down to the starting position."
+          ]
+    },
+    {
+        "Action Label": "stand",
+        "Scene Description": "human, indoor or outdoor setting, floor or ground, casual attire",
+        "Sub-Action Description": [
+            "A person shifts their weight forward while sitting or crouching.",
+            "A person places their feet firmly on the ground and begins pushing upward.",
+            "A person extends their legs and straightens their back.",
+            "A person reaches a fully upright standing position with a balanced posture."
+          ]
+    },
+    {
+        "Action Label": "sword",
+        "Scene Description": "two humans, outdoor or indoor setting, swords in hand, focused expressions, possibly wearing protective gear or costumes, with a neutral background",
+        "Sub-Action Description": [
+            "A person grips the hilt of a sword while holding it in a ready position.",
+            "A person raises or adjusts the sword, positioning it for an attack or defense.",
+            "A person swings or thrusts the sword toward a target with controlled movement.",
+            "A person retracts the sword and prepares for the next motion or stance adjustment."
+          ]
+    },
+    {
+        "Action Label": "sword exercise",
+        "Scene Description": "one human, indoor or outdoor setting, practicing with a sword, wearing workout attire, possibly in a dojo or open space with clear surroundings",
+        "Sub-Action Description": [
+            "A person stands in a balanced stance while holding a sword in a ready position.",
+            "A person raises or adjusts the sword, preparing for a specific technique or motion.",
+            "A person executes a controlled swing, thrust, or defensive maneuver.",
+            "A person returns to a neutral stance, preparing for the next sequence in the exercise."
+          ]
+    },
+    {
+        "Action Label": "throw",
+        "Scene Description": "human, outdoor setting, object (like a ball), grass or field",
+        "Sub-Action Description": [
+            "A person grips an object firmly in their hand while positioning their body.",
+            "A person pulls their arm back, preparing to generate momentum.",
+            "A person swings their arm forward and releases the object.",
+            "A person follows through with their arm movement while watching the object travel."
+          ]
+    },
+    {
+        "Action Label": "turn",
+        "Scene Description": "one human, indoor or outdoor setting, casual attire, possibly with a neutral background, focusing on the head movement",
+        "Sub-Action Description": [
+            "A person shifts their weight slightly in preparation for rotation.",
+            "A person begins rotating their body or head in the intended direction.",
+            "A person reaches the new orientation with their body or head fully turned.",
+            "A person stabilizes their position after completing the turn."
+          ]
+    },
+    {
+        "Action Label": "walk",
+        "Scene Description": "human, outdoor setting, path or sidewalk, casual attire",
+        "Sub-Action Description": [
+            "A person shifts their weight forward and lifts one foot off the ground.",
+            "A person moves the lifted foot forward and places it on the ground.",
+            "A person shifts their weight onto the front foot while lifting the back foot.",
+            "A person repeats the stepping motion, maintaining a steady walking pace."
+          ]
+    },
+    {
+        "Action Label": "wave",
+        "Scene Description": "human, outdoor or indoor setting, casual attire, possibly other people in the background",
+        "Sub-Action Description": [
+            "A person raises one hand away from their body.",
+            "A person extends their arm and positions their palm outward.",
+            "A person moves their hand side to side or up and down in a waving motion.",
+            "A person lowers their hand back to a resting position."
+          ]
+    }
+]

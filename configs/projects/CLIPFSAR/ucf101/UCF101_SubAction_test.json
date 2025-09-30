@@ -1,0 +1,132 @@
+[
+    {"Action Label": "Blowing Candles",
+"Scene Description": "human, candles, indoor setting, possibly on a cake or surface",
+"Sub-Action Description": [
+"Stage 1: A person leans forward towards the candles, preparing to blow them out.", "Stage 2: The person exhales with a focused breath, aiming at the flames to extinguish them.", "Stage 3: The flames go out, and the candles emit a small trail of smoke as the person finishes blowing."
+]
+},
+
+{"Action Label": "Clean and Jerk",
+"Scene Description": "human, barbell with weights, gym or athletic setting, athletic attire",
+"Sub-Action Description": [
+"Stage 1: A person stands with feet shoulder-width apart, gripping the barbell on the ground and preparing to lift.", "Stage 2: The person lifts the barbell from the floor to their shoulders in a smooth motion (the 'clean'), bending their knees slightly for stability.", "Stage 3: The person pushes the barbell overhead, fully extending their arms and legs to complete the 'jerk' phase of the lift."
+]
+},
+
+{"Action Label": "Cliff Diving",
+"Scene Description": "human, cliff, water (lake ocean or river), outdoor setting",
+"Sub-Action Description": [
+"Stage 1: A person stands at the edge of a cliff, preparing to dive, with a view of the water below.", "Stage 2: The person leaps off the cliff, positioning their body in the air with arms extended or tucked.", "Stage 3: The person descends toward the water, preparing to enter smoothly to complete the dive."
+]
+},
+{"Action Label": "Cutting in Kitchen",
+"Scene Description": "human, knife, cutting board, food items (such as vegetables fruits or meat), kitchen setting",
+"Sub-Action Description": [
+"Stage 1: A person places a food item on a cutting board, holding a knife in one hand.", "Stage 2: The person begins slicing or chopping the food item, moving the knife in a controlled motion.", "Stage 3: The person continues cutting, arranging the sliced pieces on the board or nearby plate."
+]
+},
+
+{"Action Label": "Diving",
+"Scene Description": "human, diving board or platform, swimming pool or body of water, outdoor or indoor setting",
+"Sub-Action Description": [
+"Stage 1: A person stands at the edge of the diving board or platform, preparing to dive, with arms positioned for balance.", "Stage 2: The person jumps or pushes off, launching into the air with a streamlined posture or dive form.", "Stage 3: The person enters the water smoothly, creating minimal splash as they complete the dive."
+]
+},
+{"Action Label": "Floor Gymnastics",
+"Scene Description": "gymnast, open floor mat, gymnasium or competition setting, athletic attire",
+"Sub-Action Description": [
+"Stage 1: A gymnast begins their routine by taking a starting position on the floor mat, preparing for a sequence of movements.", "Stage 2: The gymnast performs a series of acrobatic moves, such as flips, handsprings, and tumbles, across the floor mat with controlled form.", "Stage 3: The gymnast finishes their routine with a final pose, demonstrating balance and precision."
+]
+},
+{"Action Label": "Golf Swing",
+"Scene Description": "human, golf club, golf ball, tee, outdoor golf course, grassy area",
+"Sub-Action Description": [
+"Stage 1: A golfer stands next to the golf ball on the tee, positioning their feet and preparing for the swing.", "Stage 2: The golfer pulls the club back, winding up for a powerful swing while keeping their eyes on the ball.", "Stage 3: The golfer swings the club forward, making contact with the ball and sending it into the air toward the target."
+]
+},
+{"Action Label": "Handstand Walking",
+"Scene Description": "human, flat surface, gym or open space, athletic attire",
+"Sub-Action Description": [
+"Stage 1: A person positions themselves on their hands, balancing upside down in a handstand.", "Stage 2: The person begins to move their hands one after the other, propelling themselves forward while maintaining balance.", "Stage 3: The person continues walking on their hands, maintaining stability and control as they progress."
+]
+},
+
+{"Action Label": "Horse Race",
+"Scene Description": "jockey, horse, racetrack, outdoor setting, spectators (optional)",
+"Sub-Action Description": [
+"Stage 1: Horses and jockeys line up at the starting gate, preparing to begin the race.", "Stage 2: The gate opens, and the horses surge forward, galloping down the track as jockeys guide them.", "Stage 3: The horses approach the finish line, with jockeys urging their horses to maintain top speed for the final stretch."
+]
+},
+{"Action Label": "Ice Dancing",
+"Scene Description": "two skaters, ice rink, indoor setting, performance attire",
+"Sub-Action Description": [
+"Stage 1: Two skaters begin their routine on the ice, holding hands or positioned side by side in a graceful starting pose.", "Stage 2: The skaters perform synchronized movements and spins, gliding across the ice in harmony.", "Stage 3: The skaters finish their routine with a final pose, demonstrating elegance and coordination."
+]
+},
+{"Action Label": "Jump Rope",
+"Scene Description": "human, jump rope, open space (indoor or outdoor), athletic attire",
+"Sub-Action Description": [
+"Stage 1: A person holds the jump rope handles, positioning the rope behind their feet, ready to begin.", "Stage 2: The person swings the rope overhead and down towards the ground, timing their jump as the rope nears their feet.", "Stage 3: The person jumps as the rope passes beneath them, continuing in a steady rhythm for repeated jumps."
+]
+},
+{"Action Label": "Pommel Horse",
+"Scene Description": "gymnast, pommel horse apparatus, gymnasium, athletic attire",
+"Sub-Action Description": [
+"Stage 1: A gymnast places both hands on the pommel horse, preparing to begin their routine.", "Stage 2: The gymnast swings their legs in a circular motion while supporting their body with their hands, moving smoothly over the pommel horse.", "Stage 3: The gymnast continues the routine with controlled movements and complex leg swings, eventually dismounting with balance and precision."
+]
+},{"Action Label": "Punch",
+"Scene Description": "human, indoor or outdoor space, boxing gloves (optional)",
+"Sub-Action Description": [
+"Stage 1: A person stands in a fighting stance, fists raised and body positioned to punch.", "Stage 2: The person extends their arm forward, delivering a punch with a quick motion.", "Stage 3: The person retracts their arm, returning to the starting stance in preparation for another punch."
+]
+},
+{"Action Label": "Rock Climbing Indoor",
+"Scene Description": "human, climbing wall, indoor gym, harness, climbing holds, athletic attire",
+"Sub-Action Description": [
+"Stage 1: A climber stands at the base of the indoor climbing wall, securing their harness and preparing to start.", "Stage 2: The climber begins ascending, gripping holds with their hands and placing their feet on footholds, moving steadily upward.", "Stage 3: The climber reaches a higher point on the wall, maintaining balance and control as they continue climbing."
+]
+},
+{"Action Label": "Salsa Spin",
+"Scene Description": "two dancers, dance floor, indoor setting, dance attire",
+"Sub-Action Description": [
+"Stage 1: A pair of dancers stands facing each other on the dance floor, holding hands or in close position, preparing for a spin.", "Stage 2: One dancer initiates the spin, guiding their partner in a smooth, controlled rotation.", "Stage 3: The spinning dancer completes the turn, returning to face their partner and resuming the dance rhythm."
+]
+},
+{"Action Label": "Skiing",
+"Scene Description": "human, skis, snow-covered slope, ski poles, outdoor mountain setting, winter attire",
+"Sub-Action Description": [
+"Stage 1: A skier stands at the top of a snowy slope, holding ski poles and positioning skis forward.", "Stage 2: The skier begins descending the slope, bending their knees and using poles for balance.", "Stage 3: The skier glides down the hill, making controlled turns and adjusting posture to navigate the terrain."
+]
+},{"Action Label": "Sky Diving",
+"Scene Description": "human, parachute, sky, airplane (optional), outdoor setting, skydiving suit and gear",
+"Sub-Action Description": [
+"Stage 1: A skydiver jumps from an airplane at a high altitude, positioned face-down and beginning free fall.", "Stage 2: The skydiver maintains a stable free-fall position, with arms and legs extended to control descent.", "Stage 3: The skydiver deploys the parachute, slowing their descent and guiding the parachute towards the landing zone."
+]
+},
+{"Action Label": "Still Rings",
+"Scene Description": "gymnast, still rings apparatus, gymnasium, athletic attire",
+"Sub-Action Description": [
+"Stage 1: A gymnast grips the still rings, lifting their body into a controlled starting position.", "Stage 2: The gymnast performs various strength and balance poses, such as the 'iron cross' or 'L-sit', holding steady on the rings.", "Stage 3: The gymnast completes the routine with a controlled dismount, releasing the rings and landing on the mat below with precision."
+]
+},
+{"Action Label": "Surfing",
+"Scene Description": "human, surfboard, ocean or large wave, outdoor beach setting, wetsuit (optional)",
+"Sub-Action Description": [
+"Stage 1: A surfer paddles on their surfboard in the ocean, positioning themselves to catch an approaching wave.", "Stage 2: The surfer stands up on the board as the wave carries them forward, balancing with bent knees and arms extended.", "Stage 3: The surfer rides along the wave, shifting weight to steer and maintain balance as the wave continues."
+]
+},
+{"Action Label": "Tennis Swing",
+"Scene Description": "human, tennis racket, tennis ball, outdoor or indoor tennis court",
+"Sub-Action Description": [
+"Stage 1: A tennis player stands in a ready position, focusing on the incoming tennis ball and preparing their swing.", "Stage 2: The player swings the racket, making contact with the ball at the optimal point to return it over the net.", "Stage 3: The player follows through with their swing, watching as the ball travels toward the opponent's side of the court."
+]
+},
+{"Action Label": "Volleyball Spiking",
+"Scene Description": "human, volleyball, net, indoor or beach volleyball court, teammates and opponents",
+"Sub-Action Description": [
+"Stage 1: A volleyball player approaches the net, preparing to jump for a spike as the ball is set.", "Stage 2: The player jumps, extending their arm back to prepare for a powerful hit.", "Stage 3: The player strikes the ball with an open hand, directing it forcefully downward over the net towards the opponent’s side."
+]
+}
+
+
+]
